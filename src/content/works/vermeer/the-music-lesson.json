@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 140,
+  "title": "音楽の稽古",
+  "titleEn": "The Music Lesson",
+  "year": "1662–1664年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 74.1,
+    "width": 64.6
+  },
+  "museum": "ロイヤル・コレクション",
+  "city": "ロンドン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Royal Collection, London",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - Lady at the Virginal with a Gentleman, 'The Music Lesson' - Google Art Project.jpg",
+    "sha1": "80b2c1713ee7cc8bb662b2215e16505f8c4b8eaf",
+    "from": "Google Arts & Culture"
+  }
+}

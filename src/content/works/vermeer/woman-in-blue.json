@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 150,
+  "title": "青衣の女",
+  "titleEn": "Woman in Blue Reading a Letter",
+  "year": "1662–1665年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 46.6,
+    "width": 39.1
+  },
+  "museum": "アムステルダム国立美術館",
+  "city": "アムステルダム",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン／CC0",
+    "credit": "Rijksmuseum, Amsterdam",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Vermeer, Johannes - Woman reading a letter - ca. 1662-1663.jpg",
+    "sha1": "5b41cfc076973b98ddf14adc93ef0eebd9add5a7",
+    "from": "出典の記載なし"
+  }
+}

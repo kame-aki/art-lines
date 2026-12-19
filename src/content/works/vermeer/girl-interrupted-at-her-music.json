@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 110,
+  "title": "中断された音楽の稽古",
+  "titleEn": "Girl Interrupted at Her Music",
+  "year": "1658–1661年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 39.4,
+    "width": 44.5
+  },
+  "museum": "フリック・コレクション",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "The Frick Collection, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Vermeer Girl Interrupted at Her Music.jpg",
+    "sha1": "f8a5a98e288b6d279a557dde1518fb6a3dc88fa2",
+    "from": "出典の記載なし"
+  }
+}

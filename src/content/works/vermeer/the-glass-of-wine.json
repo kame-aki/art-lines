@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 100,
+  "title": "紳士とワインを飲む女",
+  "titleEn": "The Glass of Wine",
+  "year": "1658–1661年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 67.7,
+    "width": 79.6
+  },
+  "museum": "ベルリン国立絵画館",
+  "city": "ベルリン",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC-SA",
+    "credit": "Staatliche Museen zu Berlin, Gemäldegalerie",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Jan Vermeer van Delft - The Glass of Wine - Google Art Project.jpg",
+    "sha1": "79d4cf6abc8794b47bc028c800fe3673019f6211",
+    "from": "Google Arts & Culture"
+  }
+}

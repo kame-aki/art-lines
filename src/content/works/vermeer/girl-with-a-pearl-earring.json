@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "faces",
+  "order": 220,
+  "title": "真珠の耳飾りの少女",
+  "titleEn": "Girl with a Pearl Earring",
+  "year": "1665–1667年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 44.5,
+    "width": 39
+  },
+  "museum": "マウリッツハイス美術館",
+  "city": "ハーグ",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "非営利のみ・クレジット表示",
+    "credit": "Mauritshuis, The Hague",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - Girl with a Pearl Earring - 670 - Mauritshuis.jpg",
+    "sha1": "1c104cbceec16958e38f2c6c3e4171b10efe94f1",
+    "from": "Mauritshuis"
+  }
+}

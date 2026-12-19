@@ -1,0 +1,28 @@
+{
+  "artist": "vermeer",
+  "chapter": "late",
+  "order": 350,
+  "title": "ヴァージナルの前に座る若い女",
+  "titleEn": "Young Woman Seated at a Virginal",
+  "year": "1670–1672年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 25.2,
+    "width": 20
+  },
+  "museum": "ライデン・コレクション",
+  "city": "ニューヨーク",
+  "note": "フェルメールの作かどうか、専門家の意見が分かれている。",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC",
+    "credit": "The Leiden Collection, New York",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Vermeer - A young Woman seated at the Virginals.jpg",
+    "sha1": "21e81d78048ebe1ab45622113aa00176c68c4cf8",
+    "from": "出典の記載なし"
+  }
+}

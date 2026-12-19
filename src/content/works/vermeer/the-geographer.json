@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "mature",
+  "order": 290,
+  "title": "地理学者",
+  "titleEn": "The Geographer",
+  "year": "1668–1669年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 51.6,
+    "width": 45.4
+  },
+  "museum": "シュテーデル美術館",
+  "city": "フランクフルト",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン",
+    "credit": "Städel Museum, Frankfurt am Main",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - The Geographer - Google Art Project.jpg",
+    "sha1": "1bac62299937ed218aa11d135154308145a8bc57",
+    "from": "Google Arts & Culture"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "mature",
+  "order": 280,
+  "title": "天文学者",
+  "titleEn": "The Astronomer",
+  "year": "1668年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 50.8,
+    "width": 46.3
+  },
+  "museum": "ルーヴル美術館",
+  "city": "パリ",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée du Louvre, Paris",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - The Astronomer - 1668.jpg",
+    "sha1": "84833b55b1926ecac90a2aa153ea05c896cc596e",
+    "from": "Google Arts & Culture"
+  }
+}

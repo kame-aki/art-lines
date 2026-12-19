@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "mature",
+  "order": 300,
+  "title": "レースを編む女",
+  "titleEn": "The Lacemaker",
+  "year": "1669–1671年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 24.5,
+    "width": 21
+  },
+  "museum": "ルーヴル美術館",
+  "city": "パリ",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée du Louvre, Paris",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - The lacemaker (c.1669-1671).jpg",
+    "sha1": "56e8bdc2adcfd338105745ded3973cc9d9a3c13b",
+    "from": "Musée du Louvre"
+  }
+}

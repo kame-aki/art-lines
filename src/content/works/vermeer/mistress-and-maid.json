@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "mature",
+  "order": 260,
+  "title": "婦人と召使",
+  "titleEn": "Mistress and Maid",
+  "year": "1666–1667年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 90.2,
+    "width": 78.7
+  },
+  "museum": "フリック・コレクション",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "The Frick Collection, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Vermeer Lady Maidservant Holding Letter.jpg",
+    "sha1": "97ccb2513e866145959e9d6b24269f276800f0ff",
+    "from": "出典の記載なし"
+  }
+}

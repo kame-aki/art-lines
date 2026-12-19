@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "early",
+  "order": 20,
+  "title": "マリアとマルタの家のキリスト",
+  "titleEn": "Christ in the House of Martha and Mary",
+  "year": "1654–1656年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 158.5,
+    "width": 141.5
+  },
+  "museum": "スコットランド国立美術館",
+  "city": "エディンバラ",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC",
+    "credit": "National Galleries of Scotland",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project.jpg",
+    "sha1": "d48f03abc1fda086311756505735139a66c27dd7",
+    "from": "Google Arts & Culture"
+  }
+}

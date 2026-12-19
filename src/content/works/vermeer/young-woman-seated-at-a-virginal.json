@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "late",
+  "order": 360,
+  "title": "ヴァージナルの前に座る女",
+  "titleEn": "A Young Woman Seated at a Virginal",
+  "year": "1670–1675年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 51.5,
+    "width": 45.5
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ロンドン",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC-ND",
+    "credit": "The National Gallery, London",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - Zittende Klavecimbelspeelster (1673-1675).jpg",
+    "sha1": "e1b9e352b2a754feadbf0675b62e7fb7a5690994",
+    "from": "書籍からのスキャン"
+  }
+}

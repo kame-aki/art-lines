@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 120,
+  "title": "ワイングラスを持つ娘",
+  "titleEn": "The Girl with the Wineglass",
+  "year": "1659–1660年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 78,
+    "width": 67.5
+  },
+  "museum": "アントン・ウルリッヒ公爵美術館",
+  "city": "ブラウンシュヴァイク",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Herzog Anton Ulrich-Museum, Braunschweig",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - The Girl with the Wine Glass.jpg",
+    "sha1": "8a65166b1fdb23201eef2ea89be7999be14ea7d3",
+    "from": "Herzog Anton Ulrich-Museum"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "mature",
+  "order": 250,
+  "title": "絵画芸術",
+  "titleEn": "The Art of Painting",
+  "year": "1662–1668年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 120,
+    "width": 100
+  },
+  "museum": "美術史美術館",
+  "city": "ウィーン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Kunsthistorisches Museum, Wien",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Jan Vermeer - The Art of Painting - Google Art Project.jpg",
+    "sha1": "8df2034b6a40f6b491fe232b676a4507bd54a4d0",
+    "from": "Google Arts & Culture"
+  }
+}

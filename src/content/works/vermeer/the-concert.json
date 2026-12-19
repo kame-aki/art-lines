@@ -1,0 +1,28 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 200,
+  "title": "合奏",
+  "titleEn": "The Concert",
+  "year": "1664–1667年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 72.5,
+    "width": 64.7
+  },
+  "museum": "イザベラ・スチュワート・ガードナー美術館",
+  "city": "ボストン",
+  "note": "1990年3月に美術館から盗まれ、いまも行方がわからない。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Isabella Stewart Gardner Museum, Boston",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Vermeer The Concert.jpg",
+    "sha1": "c0892d784f70e810ecd4080d735423124debbe1f",
+    "from": "出典の記載なし"
+  }
+}

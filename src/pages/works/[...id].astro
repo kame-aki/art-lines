@@ -1,0 +1,48 @@
+---
+// 作品ページ（全画家共通）
+import { getCollection, getEntry } from 'astro:content';
+import Artwork from '../../components/Artwork.astro';
+import Base from '../../layouts/Base.astro';
+import { href, sourceOf, worksOf } from '../../lib/works';
+
+export async function getStaticPaths() {
+  const artists = await getCollection('artists');
+  const paths = await Promise.all(
+    artists.map(async ({ id }) => {
+      const works = await worksOf(id);
+      return works.map((work, i) => ({
+        params: { id: work.id },
+        props: { work, prev: works[i - 1], next: works[i + 1] },
+      }));
+    }),
+  );
+  return paths.flat();
+}
+
+const { work, prev, next } = Astro.props;
+const { data } = work;
+const artist = (await getEntry(data.artist))!;
+const source = sourceOf(work);
+---
+
+<Base title={data.title}>
+  <p><a href={href(`${artist.id}/#${data.chapter}`)}>{artist.data.name}の展示室へ戻る</a></p>
+  <Artwork work={work} widths={[600, 1200, 1800, 2400]} sizes="(max-width: 1100px) 100vw, 1068px" eager />
+  <h1>{data.title}</h1>
+  <p lang="en">{data.titleEn}</p>
+  <p>
+    {data.year}<br />
+    {data.medium}、{data.sizeCm.height} × {data.sizeCm.width} cm<br />
+    {data.museum}（{data.city}）
+  </p>
+  {data.note && <p>{data.note}</p>}
+  <p>
+    <small>{artist.data.nameEn}, <i>{data.titleEn}</i>. {data.rights.credit}.<br />
+    画像：<a href={source.url}>{source.label}</a>、{data.rights.terms}</small>
+  </p>
+  <p>
+    {prev && <a href={href(`works/${prev.id}/`)}>前：{prev.data.title}</a>}
+    {prev && next && ' ／ '}
+    {next && <a href={href(`works/${next.id}/`)}>次：{next.data.title}</a>}
+  </p>
+</Base>

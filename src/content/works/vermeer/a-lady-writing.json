@@ -1,0 +1,26 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 210,
+  "title": "手紙を書く女",
+  "titleEn": "A Lady Writing",
+  "year": "1665年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 45,
+    "width": 39.9
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 46437,
+    "uuid": "ea55879e-57f1-494d-9043-6dedb384bdc8"
+  }
+}

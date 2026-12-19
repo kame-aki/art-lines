@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 180,
+  "title": "真珠の首飾りの女",
+  "titleEn": "Woman with a Pearl Necklace",
+  "year": "1662–1665年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 55,
+    "width": 45
+  },
+  "museum": "ベルリン国立絵画館",
+  "city": "ベルリン",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC-SA",
+    "credit": "Staatliche Museen zu Berlin, Gemäldegalerie",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Jan Vermeer van Delft - Young Woman with a Pearl Necklace - Google Art Project.jpg",
+    "sha1": "dd409473105fad8349f2fbee889327517e5f61dc",
+    "from": "Google Arts & Culture"
+  }
+}

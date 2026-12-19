@@ -1,0 +1,25 @@
+{
+  "artist": "vermeer",
+  "chapter": "faces",
+  "order": 230,
+  "title": "少女",
+  "titleEn": "Study of a Young Woman",
+  "year": "1665–1667年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 44.5,
+    "width": 40
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 437879
+  }
+}

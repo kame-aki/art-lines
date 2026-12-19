@@ -1,0 +1,25 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 160,
+  "title": "水差しを持つ女",
+  "titleEn": "Young Woman with a Water Pitcher",
+  "year": "1662年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 45.7,
+    "width": 40.6
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 437881
+  }
+}

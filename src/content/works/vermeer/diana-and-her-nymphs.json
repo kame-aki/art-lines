@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "early",
+  "order": 10,
+  "title": "ディアナとニンフたち",
+  "titleEn": "Diana and her Nymphs",
+  "year": "1653–1656年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 97.8,
+    "width": 104.6
+  },
+  "museum": "マウリッツハイス美術館",
+  "city": "ハーグ",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "非営利のみ・クレジット表示",
+    "credit": "Mauritshuis, The Hague",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - Diana and her Nymphs - 406 - Mauritshuis.jpg",
+    "sha1": "0467d43584884c79828f1e8bd869f5998f4a5143",
+    "from": "Mauritshuis"
+  }
+}

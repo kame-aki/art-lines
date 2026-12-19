@@ -1,0 +1,26 @@
+{
+  "artist": "vermeer",
+  "chapter": "faces",
+  "order": 240,
+  "title": "赤い帽子の女",
+  "titleEn": "Girl with the Red Hat",
+  "year": "1669年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 22.8,
+    "width": 18
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 60,
+    "uuid": "b705a403-3496-42e8-abf5-a37e34c32198"
+  }
+}

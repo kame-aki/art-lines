@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "late",
+  "order": 320,
+  "title": "手紙を書く婦人と召使",
+  "titleEn": "Woman Writing a Letter, with her Maid",
+  "year": "1670–1671年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 71.1,
+    "width": 60.5
+  },
+  "museum": "アイルランド国立美術館",
+  "city": "ダブリン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "National Gallery of Ireland, Dublin",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "DublinVermeer.jpg",
+    "sha1": "d5142183d77d9c3d4cde5d3d7031d18733cffc1b",
+    "from": "出典の記載なし"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 70,
+  "title": "窓辺で手紙を読む女",
+  "titleEn": "Girl Reading a Letter at an Open Window",
+  "year": "1657–1659年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 83,
+    "width": 64.5
+  },
+  "museum": "アルテ・マイスター絵画館",
+  "city": "ドレスデン",
+  "note": "2021年に修復が終わり、塗りつぶされていた壁のキューピッドの絵が再び現れた。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Staatliche Kunstsammlungen Dresden, Gemäldegalerie Alte Meister",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Jan Vermeer van Delft - Brieflezend meisje bij het venster (ca. 1657-59).jpg",
+    "sha1": "52354a4500abc1a75dfa52b6d97a63fba694a6e7",
+    "from": "Staatliche Kunstsammlungen Dresden"
+  }
+}

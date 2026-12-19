@@ -1,0 +1,25 @@
+{
+  "artist": "vermeer",
+  "chapter": "late",
+  "order": 330,
+  "title": "信仰の寓意",
+  "titleEn": "Allegory of the Catholic Faith",
+  "year": "1670–1672年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 114.3,
+    "width": 88.9
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 437877
+  }
+}

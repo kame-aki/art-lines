@@ -1,0 +1,35 @@
+{
+  "name": "ヨハネス・フェルメール",
+  "nameEn": "Johannes Vermeer",
+  "born": 1632,
+  "died": 1675,
+  "place": "オランダ、デルフト",
+  "status": "open",
+  "summary": "1632年にデルフトで洗礼を受け、1675年に43歳で亡くなった画家。室内にたたずむ人物と、窓から差す光を描いた。",
+  "chapters": [
+    {
+      "id": "early",
+      "title": "初期"
+    },
+    {
+      "id": "delft",
+      "title": "デルフトの日常"
+    },
+    {
+      "id": "window-light",
+      "title": "窓辺の光"
+    },
+    {
+      "id": "faces",
+      "title": "顔の習作"
+    },
+    {
+      "id": "mature",
+      "title": "円熟期"
+    },
+    {
+      "id": "late",
+      "title": "晩年"
+    }
+  ]
+}

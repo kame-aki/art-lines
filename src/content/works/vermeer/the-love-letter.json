@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "mature",
+  "order": 270,
+  "title": "恋文",
+  "titleEn": "The Love Letter",
+  "year": "1667–1670年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 44,
+    "width": 38.5
+  },
+  "museum": "アムステルダム国立美術館",
+  "city": "アムステルダム",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン／CC0",
+    "credit": "Rijksmuseum, Amsterdam",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Vermeer, Johannes - The Loveletter.jpg",
+    "sha1": "3cc10c4c64b5199a3f7309e762ad5b5f1f255cb7",
+    "from": "Rijksmuseum"
+  }
+}

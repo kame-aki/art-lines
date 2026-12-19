@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 80,
+  "title": "小路",
+  "titleEn": "The Little Street",
+  "year": "1657–1661年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 54.3,
+    "width": 44
+  },
+  "museum": "アムステルダム国立美術館",
+  "city": "アムステルダム",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン／CC0",
+    "credit": "Rijksmuseum, Amsterdam",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - Gezicht op huizen in Delft, bekend als 'Het straatje' - Google Art Project.jpg",
+    "sha1": "1c2357fb53d34e09e6e1d9c0fd7cde965b530ff2",
+    "from": "Google Arts & Culture"
+  }
+}

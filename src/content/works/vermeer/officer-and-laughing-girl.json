@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 60,
+  "title": "兵士と笑う女",
+  "titleEn": "Officer and Laughing Girl",
+  "year": "1655–1660年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 50.5,
+    "width": 46
+  },
+  "museum": "フリック・コレクション",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "The Frick Collection, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - De Soldaat en het Lachende Meisje - Google Art Project.jpg",
+    "sha1": "e0f33debc89f0e40c2766900e80f2b36944c3959",
+    "from": "Google Arts & Culture"
+  }
+}

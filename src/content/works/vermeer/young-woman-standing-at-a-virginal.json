@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "late",
+  "order": 340,
+  "title": "ヴァージナルの前に立つ女",
+  "titleEn": "A Young Woman Standing at a Virginal",
+  "year": "1670–1673年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 51.7,
+    "width": 45.2
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ロンドン",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC-ND",
+    "credit": "The National Gallery, London",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Jan Vermeer van Delft - Jonge vrouw staande bij een virginaal (ca. 1670-72).jpg",
+    "sha1": "b5c89e1f58b0e622c85d59875777dbb92b873bba",
+    "from": "Google Arts & Culture"
+  }
+}

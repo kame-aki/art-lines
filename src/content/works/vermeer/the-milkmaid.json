@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 90,
+  "title": "牛乳を注ぐ女",
+  "titleEn": "The Milkmaid",
+  "year": "1658–1661年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 45.5,
+    "width": 41
+  },
+  "museum": "アムステルダム国立美術館",
+  "city": "アムステルダム",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン／CC0",
+    "credit": "Rijksmuseum, Amsterdam",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - Het melkmeisje - Google Art Project.jpg",
+    "sha1": "2aa1e9d6dc9464d86f15521b1b86c871c1f19516",
+    "from": "Google Arts & Culture"
+  }
+}

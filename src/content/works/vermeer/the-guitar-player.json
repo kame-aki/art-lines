@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "late",
+  "order": 310,
+  "title": "ギターを弾く女",
+  "titleEn": "The Guitar Player",
+  "year": "1669–1672年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 53,
+    "width": 46.3
+  },
+  "museum": "ケンウッド・ハウス",
+  "city": "ロンドン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Kenwood House, English Heritage, London",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Jan Vermeer van Delft 013.jpg",
+    "sha1": "5564df35ca3cbe03db66f85591f7e5c42d472b4f",
+    "from": "The National Gallery, London"
+  }
+}

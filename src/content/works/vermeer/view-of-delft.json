@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "delft",
+  "order": 130,
+  "title": "デルフト眺望",
+  "titleEn": "View of Delft",
+  "year": "1660–1661年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 96.5,
+    "width": 115.7
+  },
+  "museum": "マウリッツハイス美術館",
+  "city": "ハーグ",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "非営利のみ・クレジット表示",
+    "credit": "Mauritshuis, The Hague",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - View of Delft - 92 - Mauritshuis.jpg",
+    "sha1": "dbfeab7cef30933675a6bc38c5b50a6fe58e54cf",
+    "from": "Mauritshuis"
+  }
+}

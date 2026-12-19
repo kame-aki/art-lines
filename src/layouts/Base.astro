@@ -1,0 +1,40 @@
+---
+import { href } from '../lib/works';
+
+interface Props {
+  title?: string;
+  nav?: boolean;
+}
+const { title, nav = true } = Astro.props;
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title ? `${title} | art-lines` : 'art-lines'}</title>
+  </head>
+  <body>
+    {
+      nav && (
+        <nav>
+          <a href={href()}>入口</a>
+          <a href={href('artists/')}>画家一覧</a>
+          <a href={href('credits/')}>クレジット</a>
+        </nav>
+      )
+    }
+    <main><slot /></main>
+  </body>
+</html>
+
+<style is:global>
+  /* デザインはこれから。いまは読める程度の最低限だけ。 */
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 1100px; padding: 16px; font-family: system-ui, sans-serif; line-height: 1.7; }
+  nav { display: flex; gap: 16px; margin-bottom: 24px; }
+  img { max-width: 100%; height: auto; display: block; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; }
+</style>

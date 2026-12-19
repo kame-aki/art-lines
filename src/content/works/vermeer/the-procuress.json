@@ -1,0 +1,27 @@
+{
+  "artist": "vermeer",
+  "chapter": "early",
+  "order": 40,
+  "title": "取り持ち女",
+  "titleEn": "The Procuress",
+  "year": "1656年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 143,
+    "width": 130
+  },
+  "museum": "アルテ・マイスター絵画館",
+  "city": "ドレスデン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Staatliche Kunstsammlungen Dresden, Gemäldegalerie Alte Meister",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Johannes Vermeer - The Procuress - Google Art Project.jpg",
+    "sha1": "9ebcb0c9d35ee73ca3b1313edc7ce9b9dcbb3336",
+    "from": "Google Arts & Culture"
+  }
+}

@@ -1,0 +1,43 @@
+# 作品画像を取得してリポジトリに追加する。GitHubの「Actions」タブから手動で実行する。
+name: 画像を取得
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 取得済みの画像も取り直す
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: fetch-images
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - id: fetch
+        run: npm run images -- ${{ inputs.force && '--force' || '' }}
+        continue-on-error: true
+      - name: 取得できた画像をコミット
+        run: |
+          mkdir -p src/assets/works
+          git add src/assets/works
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "作品画像を取得"
+          git push
+      - name: 失敗した作品があれば知らせる
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "取得できなかった作品があります。「npm run images」のログを見てください。"
+          exit 1

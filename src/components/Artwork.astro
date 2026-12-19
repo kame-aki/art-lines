@@ -1,0 +1,32 @@
+---
+import { Image } from 'astro:assets';
+import { imageOf, type Work } from '../lib/works';
+
+interface Props {
+  work: Work;
+  widths: number[];
+  sizes: string;
+  eager?: boolean;
+}
+const { work, widths, sizes, eager = false } = Astro.props;
+const { title, sizeCm } = work.data;
+const image = imageOf(work);
+---
+
+{
+  image ? (
+    <Image
+      src={image}
+      alt={title}
+      widths={[...widths.filter((w) => w < image.width), Math.min(Math.max(...widths), image.width)]}
+      sizes={sizes}
+      loading={eager ? 'eager' : 'lazy'}
+    />
+  ) : (
+    <div class="missing" style={`aspect-ratio: ${sizeCm.width} / ${sizeCm.height}`}>画像は未取得</div>
+  )
+}
+
+<style>
+  .missing { display: grid; place-items: center; background: #ddd; color: #555; font-size: 14px; }
+</style>

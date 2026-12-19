@@ -1,0 +1,25 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 170,
+  "title": "リュートを調弦する女",
+  "titleEn": "Young Woman with a Lute",
+  "year": "1662–1663年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 51.4,
+    "width": 45.7
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 437880
+  }
+}

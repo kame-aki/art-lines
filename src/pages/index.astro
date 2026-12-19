@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { href } from '../lib/works';
+---
+
+<Base nav={false}>
+  <h1>art-lines</h1>
+  <p>画家の作品と歴史を、展覧会のように流し見するサイト。</p>
+  <p><a class="enter" href={href('artists/')}>入場する</a></p>
+</Base>
+
+<style>
+  .enter { display: inline-block; padding: 12px 32px; border: 1px solid; }
+</style>

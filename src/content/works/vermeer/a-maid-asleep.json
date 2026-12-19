@@ -1,0 +1,25 @@
+{
+  "artist": "vermeer",
+  "chapter": "early",
+  "order": 50,
+  "title": "眠る女",
+  "titleEn": "A Maid Asleep",
+  "year": "1656–1657年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 87.6,
+    "width": 76.5
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 437878
+  }
+}

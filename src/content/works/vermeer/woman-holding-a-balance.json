@@ -1,0 +1,26 @@
+{
+  "artist": "vermeer",
+  "chapter": "window-light",
+  "order": 190,
+  "title": "天秤を持つ女",
+  "titleEn": "Woman Holding a Balance",
+  "year": "1664年頃",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 39.7,
+    "width": 35.5
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 1236,
+    "uuid": "c948cf32-e6c7-41a0-a053-0ad0562960c4"
+  }
+}

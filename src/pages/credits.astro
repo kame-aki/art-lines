@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { href, sourceOf, worksOf } from '../lib/works';
+
+const artists = await Promise.all(
+  (await getCollection('artists')).map(async (artist) => ({ artist, works: await worksOf(artist.id) })),
+);
+---
+
+<Base title="クレジット">
+  <h1>画像クレジット</h1>
+  <p>このサイトは非営利の個人サイトです。画像の利用条件は作品ごとに異なります。</p>
+  {
+    artists.map(({ artist, works }) => (
+      <section>
+        <h2>{artist.data.name}</h2>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr><th>作品</th><th>所蔵</th><th>画像の入手元</th><th>利用条件</th></tr>
+            </thead>
+            <tbody>
+              {works.map((work) => {
+                const source = sourceOf(work);
+                return (
+                  <tr>
+                    <td><a href={href(`works/${work.id}/`)}>{work.data.title}</a><br />{work.data.year}</td>
+                    <td>{work.data.rights.credit}</td>
+                    <td><a href={source.url}>{source.label}</a></td>
+                    <td>{work.data.rights.terms}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ))
+  }
+</Base>
+
+<style>
+  .scroll { overflow-x: auto; }
+  table { min-width: 640px; }
+</style>
