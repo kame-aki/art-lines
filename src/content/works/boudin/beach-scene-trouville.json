@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 360,
+  "title": "トルーヴィル、浜辺の情景",
+  "titleEn": "Beach Scene, Trouville",
+  "year": "1870年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 18.2,
+    "width": 46.2
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ロンドン",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC-ND",
+    "credit": "The National Gallery, London",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin 010.jpg",
+    "sha1": "a169463376cedd1ec2a3c52e558ae10759ad19f1",
+    "from": "The Yorck Project"
+  }
+}

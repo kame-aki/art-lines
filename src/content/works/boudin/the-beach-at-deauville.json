@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 260,
+  "title": "ドーヴィルの浜辺",
+  "titleEn": "The Beach at Deauville",
+  "year": "1864年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 34.7,
+    "width": 26
+  },
+  "museum": "クリーヴランド美術館",
+  "city": "クリーヴランド",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン／CC0",
+    "credit": "The Cleveland Museum of Art",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - The Beach at Deauville - 1946.71 - Cleveland Museum of Art.tiff",
+    "sha1": "2c494c39bc4168fe92657244ec14c5e279c9a93b",
+    "from": "Cleveland Museum of Art"
+  }
+}

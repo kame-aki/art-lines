@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 340,
+  "title": "ボルドー、白い帆船、夕べの光",
+  "titleEn": "Bordeaux, the White Sailboat, Evening Effect",
+  "year": "1874年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 25.7,
+    "width": 43.4
+  },
+  "museum": "ボルドー美術館",
+  "city": "ボルドー",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée des Beaux-Arts de Bordeaux",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Bordeaux. Le voilier blanc. Effet du soir 02.jpg",
+    "sha1": "5707dfb62035894ce4f6758d6a4146add80b69d5",
+    "from": "Commons利用者の撮影"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 350,
+  "title": "トルーヴィルの浜辺の人々",
+  "titleEn": "Figures on the Beach in Trouville",
+  "year": "1869年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 29,
+    "width": 47
+  },
+  "museum": "ティッセン＝ボルネミッサ美術館",
+  "city": "マドリード",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Carmen Thyssen-Bornemisza Collection, on loan to the Museo Nacional Thyssen-Bornemisza, Madrid",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Les figures sur la plage à Trouville.jpg",
+    "sha1": "1f3cca1472f4115b927a30b78053ebff22a0447f",
+    "from": "Museo Nacional Thyssen-Bornemisza"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "shore",
+  "order": 580,
+  "title": "干潮のトルーヴィル",
+  "titleEn": "Trouville at Low Tide",
+  "year": "1891年",
+  "medium": "油彩",
+  "sizeCm": {
+    "height": 21.9,
+    "width": 31.4
+  },
+  "museum": "イェール大学美術館",
+  "city": "ニューヘイヴン",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン",
+    "credit": "Yale University Art Gallery, New Haven",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Louis Boudin - Trouville at Low Tide - 1983.7.3 - Yale University Art Gallery.jpg",
+    "sha1": "558c4a4a5b024428b2e4a41df208703ea92aceeb",
+    "from": "Yale University Art Gallery"
+  }
+}

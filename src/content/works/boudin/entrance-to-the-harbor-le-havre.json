@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "harbor",
+  "order": 450,
+  "title": "ル・アーヴルの港の入口",
+  "titleEn": "Entrance to the Harbor, Le Havre",
+  "year": "1883年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 118.6,
+    "width": 160.2
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 61366,
+    "uuid": "05d1b6ea-8357-4fe6-a2ca-2db4fff480c6"
+  }
+}

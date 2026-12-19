@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 650,
+  "title": "干潮で浜に乗り上げた舟",
+  "titleEn": "Boats Aground at Low Tide",
+  "year": "1895年",
+  "medium": "油彩・紙",
+  "sizeCm": {
+    "height": 12,
+    "width": 27
+  },
+  "museum": "プティ・パレ（パリ市立美術館）",
+  "city": "パリ",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "Petit Palais, Musée des Beaux-Arts de la Ville de Paris",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Bateaux échoués à marée basse - PPP4821 - Musée des Beaux-Arts de la ville de Paris.jpg",
+    "sha1": "c5371e6510e5b65957fe6c0a95a320f7eeeabd2f",
+    "from": "Paris Musées"
+  }
+}

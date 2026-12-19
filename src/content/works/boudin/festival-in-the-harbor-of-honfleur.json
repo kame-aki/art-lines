@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "early",
+  "order": 120,
+  "title": "オンフルール港の祭り",
+  "titleEn": "Festival in the Harbor of Honfleur",
+  "year": "1858年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 41,
+    "width": 59.3
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 61360,
+    "uuid": "d6f248cf-a24b-4053-9d2a-b22c2276836d"
+  }
+}

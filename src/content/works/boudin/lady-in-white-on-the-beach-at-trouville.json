@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 340,
+  "title": "トルーヴィルの浜辺の白衣の婦人",
+  "titleEn": "Lady in White on the Beach at Trouville",
+  "year": "1869年",
+  "medium": "油彩・厚紙",
+  "sizeCm": {
+    "height": 31.5,
+    "width": 48.5
+  },
+  "museum": "アンドレ・マルロー近代美術館（MuMa）",
+  "city": "ル・アーヴル",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "MuMa – Musée d'art moderne André Malraux, Le Havre",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Lady in White on the Beach at Trouville - Google Art Project.jpg",
+    "sha1": "c60f708d00b9ecaa6051a6d9b64640a80ed2f0f0",
+    "from": "Google Arts & Culture"
+  }
+}

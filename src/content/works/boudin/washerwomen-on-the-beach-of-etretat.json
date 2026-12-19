@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 640,
+  "title": "エトルタの浜の洗濯女たち",
+  "titleEn": "Washerwomen on the Beach of Etretat",
+  "year": "1894年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 37.2,
+    "width": 54.9
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 52161,
+    "uuid": "5258dd44-266b-4d20-b4eb-d8a26f5ecdda"
+  }
+}

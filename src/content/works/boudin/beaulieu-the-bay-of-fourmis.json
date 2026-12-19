@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 620,
+  "title": "ボーリュー、フルミ湾",
+  "titleEn": "Beaulieu: The Bay of Fourmis",
+  "year": "1892年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 54.9,
+    "width": 90.2
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Beaulieu, La baie de Fourmis.jpg",
+    "sha1": "9e2a0de8181e614033dc9d27226030a1e91afc0c",
+    "from": "The Metropolitan Museum of Art"
+  }
+}

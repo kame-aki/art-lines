@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "shore",
+  "order": 560,
+  "title": "エタープルの干潮",
+  "titleEn": "Low Tide at Étaples",
+  "year": "1886年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 79,
+    "width": 109
+  },
+  "museum": "ボルドー美術館",
+  "city": "ボルドー",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée des Beaux-Arts de Bordeaux",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Marée basse à Étaples 02.jpg",
+    "sha1": "5bd551704c8bd2035afe94f1c03a3f38b91ab80c",
+    "from": "Commons利用者の撮影"
+  }
+}

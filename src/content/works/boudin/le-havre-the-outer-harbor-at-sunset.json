@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 360,
+  "title": "ル・アーヴル、日没の外港",
+  "titleEn": "Le Havre: The Outer Harbor at Sunset",
+  "year": "1882年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 54.5,
+    "width": 74.5
+  },
+  "museum": "バルベリーニ美術館（ハッソ・プラットナー・コレクション）",
+  "city": "ポツダム",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Museum Barberini, Potsdam, Hasso Plattner Collection",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin. Le Havre. Der Außenhafen bei Sonnenuntergang.jpg",
+    "sha1": "f5ca52503d3970c6cfd6960f3fbd344fa2db3053",
+    "from": "Museum Barberini"
+  }
+}

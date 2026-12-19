@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 220,
+  "title": "トルーヴィルの浜辺の情景",
+  "titleEn": "Beach Scene at Trouville",
+  "year": "1863年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 34.8,
+    "width": 57.5
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 61364,
+    "uuid": "85f2142e-1b34-4e75-a077-62de44276f88"
+  }
+}

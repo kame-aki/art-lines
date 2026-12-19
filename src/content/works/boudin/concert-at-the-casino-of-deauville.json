@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 300,
+  "title": "ドーヴィルのカジノのコンサート",
+  "titleEn": "Concert at the Casino of Deauville",
+  "year": "1865年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 41.7,
+    "width": 73
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 66401,
+    "uuid": "cb524d0a-8ec6-400d-a6ee-e90bcb0cf74a"
+  }
+}

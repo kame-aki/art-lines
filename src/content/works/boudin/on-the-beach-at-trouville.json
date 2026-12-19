@@ -1,0 +1,25 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 230,
+  "title": "トルーヴィルの浜辺にて",
+  "titleEn": "On the Beach at Trouville",
+  "year": "1863年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 26.7,
+    "width": 48.3
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 435749
+  }
+}

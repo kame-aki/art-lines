@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 350,
+  "title": "スヘフェニンゲンの干潮",
+  "titleEn": "Low Tide at Scheveningen",
+  "year": "1875年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 42.9,
+    "width": 64.1
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 231681,
+    "uuid": "a188a0aa-aac6-422c-9645-7d4112c3af7d"
+  }
+}

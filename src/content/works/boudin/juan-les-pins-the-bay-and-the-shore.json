@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 630,
+  "title": "ジュアン＝レ＝パン、湾と岸辺",
+  "titleEn": "Juan-les-Pins, the Bay and the Shore",
+  "year": "1893年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 54.6,
+    "width": 90.2
+  },
+  "museum": "ボストン美術館",
+  "city": "ボストン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Museum of Fine Arts, Boston",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Juan-les-Pins, la baie et de la Rive.jpg",
+    "sha1": "92b8c43959a34a931db1953f2608b1ba46bad2cd",
+    "from": "The Amica Library"
+  }
+}

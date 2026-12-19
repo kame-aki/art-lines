@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 310,
+  "title": "ヴィレルヴィルの浜辺",
+  "titleEn": "The Beach at Villerville",
+  "year": "1864年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 45.7,
+    "width": 76.3
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 46479,
+    "uuid": "b94db39d-9c08-4e31-9373-a042b662ead6"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "early",
+  "order": 130,
+  "title": "オンフルールの港",
+  "titleEn": "Harbor at Honfleur",
+  "year": "1865年",
+  "medium": "油彩",
+  "sizeCm": {
+    "height": 20.3,
+    "width": 26.7
+  },
+  "museum": "ボストン美術館",
+  "city": "ボストン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Museum of Fine Arts, Boston",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Louis Boudin - Harbor at Honfleur - 1971.425 - Museum of Fine Arts.jpg",
+    "sha1": "788326534a85121680db5001b99572f3c760de35",
+    "from": "Museum of Fine Arts, Boston"
+  }
+}

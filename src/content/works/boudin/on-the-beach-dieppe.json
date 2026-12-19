@@ -1,0 +1,25 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 250,
+  "title": "ディエップの浜辺にて",
+  "titleEn": "On the Beach, Dieppe",
+  "year": "1864年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 31.8,
+    "width": 29.2
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 437987
+  }
+}

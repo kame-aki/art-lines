@@ -1,6 +1,6 @@
 # art-lines
 
-画家の作品と歴史を、展覧会のように流し見するサイト。最初の画家はフェルメール（36点）。
+画家の作品と歴史を、展覧会のように流し見するサイト。いまの画家はフェルメール（36点）とウジェーヌ・ブーダン（54点）。
 
 公開先：https://kame-aki.github.io/art-lines/
 
@@ -26,6 +26,7 @@ npm run dev      # http://localhost:4321/art-lines/
 | `src/pages/index.astro` | エントランス |
 | `src/pages/artists.astro` | 画家一覧 |
 | `src/pages/vermeer/` | フェルメールの展示室。演出は画家ごとに自由に作る |
+| `src/pages/boudin/` | ブーダンの展示室（濃紺のテーマ） |
 | `src/pages/works/` | 作品ページ（全画家共通）。直接開いたり共有したりするとき用 |
 | `src/components/WorkDialog.astro` | 作品のダイアログ（全画家共通）。展示室で作品をクリックすると開く |
 | `src/components/WorkDetail.astro` | 作品の画像とキャプション。作品ページとダイアログで共通 |

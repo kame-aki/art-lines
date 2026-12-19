@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 240,
+  "title": "トルーヴィルの浜辺",
+  "titleEn": "Beach at Trouville",
+  "year": "1863年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 18.4,
+    "width": 34.9
+  },
+  "museum": "フィリップス・コレクション",
+  "city": "ワシントン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "The Phillips Collection, Washington",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène-Louis Boudin - Beach at Trouville - Google Art Project.jpg",
+    "sha1": "51fc6994d31aa2abda2d8a6687433a714ccfa231",
+    "from": "Google Arts & Culture"
+  }
+}

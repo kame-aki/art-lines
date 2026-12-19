@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 330,
+  "title": "トルーヴィルの浜",
+  "titleEn": "Beach of Trouville",
+  "year": "1867年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 63,
+    "width": 89
+  },
+  "museum": "国立西洋美術館",
+  "city": "東京",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "National Museum of Western Art, Tokyo",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Beach of Trouville - Google Art Project.jpg",
+    "sha1": "38f5bf9d5be7532c7ef85ede1501b7b664f17699",
+    "from": "Google Arts & Culture"
+  }
+}

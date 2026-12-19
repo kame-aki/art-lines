@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "harbor",
+  "order": 420,
+  "title": "ル・アーヴル、カジミール・ドラヴィーニュ埠頭",
+  "titleEn": "Casimir Delavigne Basin at Le Havre",
+  "year": "1874年",
+  "medium": "油彩",
+  "sizeCm": {
+    "height": 37.5,
+    "width": 47
+  },
+  "museum": "デトロイト美術館",
+  "city": "デトロイト",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Detroit Institute of Arts",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugene Louis Boudin - Casimir Delavigne Basin at Le Havre - 62.146 - Detroit Institute of Arts.jpg",
+    "sha1": "8ff44c4953a81c2d1c4a22101bc9c8c2c21f535e",
+    "from": "Detroit Institute of Arts"
+  }
+}

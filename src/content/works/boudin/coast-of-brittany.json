@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "shore",
+  "order": 510,
+  "title": "ブルターニュの海岸",
+  "titleEn": "Coast of Brittany",
+  "year": "1870年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 47.3,
+    "width": 66
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 61361,
+    "uuid": "3aabc076-e658-48c9-b48c-d6ce8a868bde"
+  }
+}

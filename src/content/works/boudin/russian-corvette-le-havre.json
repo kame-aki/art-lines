@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "harbor",
+  "order": 460,
+  "title": "ル・アーヴル、ウール船だまりのロシアのコルベット艦",
+  "titleEn": "A Russian Corvette in the Bassin de l'Eure, Le Havre",
+  "year": "1887年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 63,
+    "width": 88
+  },
+  "museum": "オルセー美術館（アジャン美術館に寄託）",
+  "city": "アジャン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée d'Orsay, Paris, on deposit at the Musée des Beaux-Arts d'Agen",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "(Agen) Corvette russe dans le port du Havre 1887 - Eugène Boudin - Musée des Beaux-Arts d'Agen.jpg",
+    "sha1": "16674758ae0331e63fa29937dbd19160ca5ffb8e",
+    "from": "Commons利用者の撮影"
+  }
+}

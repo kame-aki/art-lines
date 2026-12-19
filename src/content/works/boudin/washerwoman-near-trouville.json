@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "shore",
+  "order": 530,
+  "title": "トルーヴィル近くの洗濯女",
+  "titleEn": "Washerwoman near Trouville",
+  "year": "1872–1876年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 27.6,
+    "width": 41.3
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 61365,
+    "uuid": "31f31ddd-bc7a-46e2-a3f5-ccb23873b60c"
+  }
+}

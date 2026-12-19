@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "harbor",
+  "order": 470,
+  "title": "ル・アーヴルを出港する船と帆船",
+  "titleEn": "Ships and Sailing Boats Leaving Le Havre",
+  "year": "1887年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 90.4,
+    "width": 130.5
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 61357,
+    "uuid": "ea13b48c-eb3e-4e22-a46f-eca7f63b46d2"
+  }
+}

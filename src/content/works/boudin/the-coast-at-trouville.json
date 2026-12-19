@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "shore",
+  "order": 550,
+  "title": "トルーヴィルの海岸",
+  "titleEn": "The Coast at Trouville",
+  "year": "1881年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 46.2,
+    "width": 61.1
+  },
+  "museum": "クリーヴランド美術館",
+  "city": "クリーヴランド",
+  "rights": {
+    "level": "free",
+    "terms": "パブリックドメイン／CC0",
+    "credit": "The Cleveland Museum of Art",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - The Coast at Trouville - 1966.208 - Cleveland Museum of Art.tif",
+    "sha1": "005414ab990a0d6de22c7399651dd397156369ec",
+    "from": "Cleveland Museum of Art"
+  }
+}

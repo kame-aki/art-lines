@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 400,
+  "title": "ル・アーヴル、商業港の夕暮れ",
+  "titleEn": "Twilight on the Bassin du Commerce, Le Havre",
+  "year": "1892年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 40,
+    "width": 54.9
+  },
+  "museum": "アンドレ・マルロー近代美術館（MuMa）",
+  "city": "ル・アーヴル",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "MuMa – Musée d'art moderne André Malraux, Le Havre",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin 001.jpg",
+    "sha1": "9fbacadb718a191b53072c0aaae4ea4d5d1f4405",
+    "from": "The Yorck Project"
+  }
+}

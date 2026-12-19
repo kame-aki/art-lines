@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 330,
+  "title": "雷雲の空のカマレ港",
+  "titleEn": "Camaret, the Harbor During a Thunderstorm",
+  "year": "1873年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 79.4,
+    "width": 109.5
+  },
+  "museum": "リール宮殿美術館",
+  "city": "リール",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Palais des Beaux-Arts de Lille",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin (1824-1898) - De haven van Camaret bij onweerslucht - Palais des Beaux Arts de Lille 25-11-2010 14-55-22.jpg",
+    "sha1": "584dad9711f54d6bc09cd4267f36e430db730a39",
+    "from": "Commons利用者の撮影"
+  }
+}

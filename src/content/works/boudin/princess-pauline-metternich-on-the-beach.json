@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 320,
+  "title": "浜辺のメッテルニヒ侯爵夫人",
+  "titleEn": "Princess Pauline Metternich (1836–1921) on the Beach",
+  "year": "1865–1867年頃",
+  "medium": "油彩・厚紙（板に貼付）",
+  "sizeCm": {
+    "height": 29.5,
+    "width": 23.5
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "note": "パリ駐在のオーストリア大使の妻で、ナポレオン3世の宮廷の花形だった人。",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 437988
+  }
+}

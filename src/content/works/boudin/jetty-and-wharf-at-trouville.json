@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "harbor",
+  "order": 410,
+  "title": "トルーヴィルの突堤と波止場",
+  "titleEn": "Jetty and Wharf at Trouville",
+  "year": "1863年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 34.8,
+    "width": 58
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 61359,
+    "uuid": "4a3e29f1-a598-4902-b75e-f1061d4f5543"
+  }
+}

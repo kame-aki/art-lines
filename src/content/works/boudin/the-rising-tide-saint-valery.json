@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 390,
+  "title": "上げ潮（サン＝ヴァレリー湾）",
+  "titleEn": "The Rising Tide (Bay of Saint-Valery)",
+  "year": "1888年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 50,
+    "width": 75.3
+  },
+  "museum": "ランス美術館",
+  "city": "ランス",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée des Beaux-Arts de Reims",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "BOUDIN Eugène La marée montante (baie de Saint-Valéry) Huile sur toile.jpg",
+    "sha1": "6d5e4503f8c6e80da6d8537b8504d824e0c8c448",
+    "from": "Musée des Beaux-Arts de Reims"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "artist": "boudin",
+  "chapter": "early",
+  "order": 110,
+  "title": "サン＝タンヌ＝ラ＝パリュのパルドン祭",
+  "titleEn": "The Pardon of Sainte-Anne-la-Palud",
+  "year": "1858年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 87,
+    "width": 146.5
+  },
+  "museum": "アンドレ・マルロー近代美術館（MuMa）",
+  "city": "ル・アーヴル",
+  "note": "1859年のサロンに初めて入選した作品。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "MuMa – Musée d'art moderne André Malraux, Le Havre",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Pardon de Sainte-Anne-La-Palud.jpg",
+    "sha1": "05ccece7a6e9d44e3d354591f66811f0328274d3",
+    "from": "Google Arts & Culture"
+  }
+}

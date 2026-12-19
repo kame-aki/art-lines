@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 270,
+  "title": "トルーヴィルの浜辺",
+  "titleEn": "The Beach at Trouville",
+  "year": "1865年",
+  "medium": "油彩・厚紙",
+  "sizeCm": {
+    "height": 26.5,
+    "width": 40.5
+  },
+  "museum": "オルセー美術館",
+  "city": "パリ",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée d'Orsay, Paris",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - The Beach at Trouville - Google Art Project.jpg",
+    "sha1": "122c04b6bd64a79536c4d5bc09b0c92642ee00ee",
+    "from": "Google Arts & Culture"
+  }
+}

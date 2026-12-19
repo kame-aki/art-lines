@@ -1,0 +1,28 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 660,
+  "title": "ヴェネツィア、大運河",
+  "titleEn": "Venice, the Grand Canal",
+  "year": "1895年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 26,
+    "width": 35.2
+  },
+  "museum": "ティッセン＝ボルネミッサ美術館",
+  "city": "マドリード",
+  "note": "晩年にヴェネツィアを訪れ、運河の上に広がる空と光を描いた。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Carmen Thyssen-Bornemisza Collection, on loan to the Museo Nacional Thyssen-Bornemisza, Madrid",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Venise, le Grand Canal.jpg",
+    "sha1": "3986c0aaa57e20cc156f0beb8faf1fffb6f590b7",
+    "from": "Museo Nacional Thyssen-Bornemisza"
+  }
+}

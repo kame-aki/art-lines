@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "harbor",
+  "order": 480,
+  "title": "トルーヴィル港の入口",
+  "titleEn": "The Entrance to Trouville Harbour",
+  "year": "1888年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 32.4,
+    "width": 40.9
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ロンドン",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC-ND",
+    "credit": "The National Gallery, London",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Boudin-The-Entrance.jpg",
+    "sha1": "1197694b32dad6761a0b4a7cb2d6ce0f5676273d",
+    "from": "The National Gallery, London"
+  }
+}

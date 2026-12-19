@@ -1,0 +1,45 @@
+---
+// ブーダン専用の展示室。演出は画家ごとにこのファイルで自由に変える。
+import { getEntry } from 'astro:content';
+import Artwork from '../../components/Artwork.astro';
+import WorkDialog from '../../components/WorkDialog.astro';
+import Base from '../../layouts/Base.astro';
+import { href, worksOf } from '../../lib/works';
+
+const artist = (await getEntry('artists', 'boudin'))!.data;
+const works = await worksOf('boudin');
+---
+
+<Base title={artist.name} theme="navy">
+  <h1>{artist.name}</h1>
+  <p>{artist.nameEn}、{artist.born}–{artist.died}、{artist.place}</p>
+  <p>{artist.summary}</p>
+
+  {
+    artist.chapters.map((chapter) => (
+      <section id={chapter.id}>
+        <h2>{chapter.title}</h2>
+        <ul>
+          {works
+            .filter((work) => work.data.chapter === chapter.id)
+            .map((work) => (
+              <li>
+                <a href={href(`works/${work.id}/`)} data-work={work.id}>
+                  <Artwork work={work} widths={[300, 600, 900]} sizes="(max-width: 600px) 45vw, 260px" />
+                  {work.data.title}
+                </a>
+                <br />
+                {work.data.year}
+              </li>
+            ))}
+        </ul>
+      </section>
+    ))
+  }
+
+  <WorkDialog works={works} />
+</Base>
+
+<style>
+  ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(45%, 220px), 1fr)); gap: 24px 16px; align-items: end; }
+</style>

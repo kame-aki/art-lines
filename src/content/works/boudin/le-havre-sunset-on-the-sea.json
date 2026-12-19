@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 380,
+  "title": "ル・アーヴル、海の日没",
+  "titleEn": "Le Havre: Sunset on the Sea",
+  "year": "1885年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 65,
+    "width": 92.5
+  },
+  "museum": "バルベリーニ美術館（ハッソ・プラットナー・コレクション）",
+  "city": "ポツダム",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Museum Barberini, Potsdam, Hasso Plattner Collection",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin. Le-Havre. Sonnenuntergang am Meer.jpg",
+    "sha1": "c093038e2a04ecdcab419f62d813c2d0aefefa08",
+    "from": "Museum Barberini"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "harbor",
+  "order": 440,
+  "title": "タラ漁船の帰港",
+  "titleEn": "Return of the Terre-Neuvier",
+  "year": "1875年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 73.5,
+    "width": 100.7
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "note": "テール＝ヌーヴィエは、ニューファンドランド沖までタラを獲りに出る漁船のこと。",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 46562,
+    "uuid": "fbc1ce61-2a72-4cc8-8626-60c5a45110ec"
+  }
+}

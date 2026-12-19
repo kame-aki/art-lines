@@ -1,0 +1,25 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 320,
+  "title": "浜辺にて、日没",
+  "titleEn": "On the Beach, Sunset",
+  "year": "1865年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 38.1,
+    "width": 58.4
+  },
+  "museum": "メトロポリタン美術館",
+  "city": "ニューヨーク",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "The Metropolitan Museum of Art, New York",
+    "confirmed": true
+  },
+  "source": {
+    "type": "met",
+    "objectId": 438551
+  }
+}

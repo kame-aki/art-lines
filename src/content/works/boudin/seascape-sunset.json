@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 370,
+  "title": "海景、日没",
+  "titleEn": "Seascape, Sunset",
+  "year": "1883年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 26.7,
+    "width": 21
+  },
+  "museum": "リオデジャネイロ国立美術館",
+  "city": "リオデジャネイロ",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Museu Nacional de Belas Artes, Rio de Janeiro",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Marinha - Pôr do Sol.jpg",
+    "sha1": "5bf19f0c153a65c6b530c246acbebd5d6d1d2682",
+    "from": "書籍からのスキャン"
+  }
+}

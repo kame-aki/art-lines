@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 610,
+  "title": "エトルタ、アヴァルの断崖",
+  "titleEn": "Étretat, the Cliff of Aval",
+  "year": "1890年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 79.9,
+    "width": 109.9
+  },
+  "museum": "ティッセン＝ボルネミッサ美術館",
+  "city": "マドリード",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Carmen Thyssen-Bornemisza Collection, on loan to the Museo Nacional Thyssen-Bornemisza, Madrid",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Étretat. La falaise d'Aval.jpg",
+    "sha1": "574cbbff634a83c25d100f23abe2f93eeb2a5d33",
+    "from": "Museo Nacional Thyssen-Bornemisza"
+  }
+}

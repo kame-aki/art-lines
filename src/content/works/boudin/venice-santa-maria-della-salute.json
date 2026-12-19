@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 670,
+  "title": "ヴェネツィア、サン・ジョルジョから見たサルーテ聖堂",
+  "titleEn": "Venice, Santa Maria della Salute from San Giorgio",
+  "year": "1895年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 46.3,
+    "width": 65.4
+  },
+  "museum": "ボストン美術館",
+  "city": "ボストン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Museum of Fine Arts, Boston",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Louis Boudin - Venice, Santa Maria della Salute from San Giorgio - Google Art Project.jpg",
+    "sha1": "e15043b4c0edcb0e2f7eea8161ec6f06fd17fd10",
+    "from": "Google Arts & Culture"
+  }
+}

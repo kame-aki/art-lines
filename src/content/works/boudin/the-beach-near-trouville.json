@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 280,
+  "title": "トルーヴィル近郊の浜",
+  "titleEn": "The Beach near Trouville",
+  "year": "1865年",
+  "medium": "油彩",
+  "sizeCm": {
+    "height": 35.7,
+    "width": 57.7
+  },
+  "museum": "アーティゾン美術館",
+  "city": "東京",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Artizon Museum, Ishibashi Foundation, Tokyo",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - The Beach near Trouville - Google Art Project.jpg",
+    "sha1": "8bf0f1036d53c066fe78d81b9a656061979199c5",
+    "from": "Google Arts & Culture"
+  }
+}

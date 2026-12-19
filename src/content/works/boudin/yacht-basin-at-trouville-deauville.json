@@ -1,0 +1,26 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 680,
+  "title": "トルーヴィル＝ドーヴィルのヨットハーバー",
+  "titleEn": "Yacht Basin at Trouville-Deauville",
+  "year": "1895–1896年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 45.8,
+    "width": 37.1
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 52160,
+    "uuid": "b6a6ab68-cbe4-4ea3-85c5-b8c86faa9fd3"
+  }
+}

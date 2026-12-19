@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "beach",
+  "order": 310,
+  "title": "浜辺の着飾った人々",
+  "titleEn": "Fashionable Figures on the Beach",
+  "year": "1865年",
+  "medium": "油彩",
+  "sizeCm": {
+    "height": 35.5,
+    "width": 57.5
+  },
+  "museum": "ボストン美術館",
+  "city": "ボストン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Museum of Fine Arts, Boston",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Louis Boudin - Fashionable Figures on the Beach - 1974.565 - Museum of Fine Arts.jpg",
+    "sha1": "83397b76103df5ef91ed0367dc20b968fcfc5365",
+    "from": "Museum of Fine Arts, Boston"
+  }
+}

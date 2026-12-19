@@ -1,0 +1,28 @@
+{
+  "artist": "boudin",
+  "chapter": "late",
+  "order": 690,
+  "title": "ル・アーヴル、フラスカティ前の突風",
+  "titleEn": "Gust of Wind at Frascati, Le Havre",
+  "year": "1896年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 55.5,
+    "width": 91
+  },
+  "museum": "プティ・パレ（パリ市立美術館）",
+  "city": "パリ",
+  "note": "フラスカティは、ル・アーヴルの海辺にあった高級ホテル。",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "Petit Palais, Musée des Beaux-Arts de la Ville de Paris",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Eugène Boudin - Coup de vent devant Frascati, Le Havre - PPP19 - Musée des Beaux-Arts de la ville de Paris.jpg",
+    "sha1": "222fa58c406410486a4229093cc01e2db3a8aa6e",
+    "from": "Paris Musées"
+  }
+}
