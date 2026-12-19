@@ -1,0 +1,45 @@
+---
+// 作品の画像とキャプション。作品ページとダイアログで共通に使う。
+import { getEntry } from 'astro:content';
+import { sourceOf, type Work } from '../lib/works';
+import Artwork from './Artwork.astro';
+
+interface Props {
+  work: Work;
+  /** 作品ページでは h1、ダイアログでは h2 */
+  heading?: 'h1' | 'h2';
+  sizes: string;
+  eager?: boolean;
+}
+const { work, heading: Heading = 'h2', sizes, eager = false } = Astro.props;
+const { data } = work;
+const artist = (await getEntry(data.artist))!;
+const source = sourceOf(work);
+---
+
+<div class="work-detail">
+  <div class="work-detail__image">
+    <Artwork work={work} widths={[600, 1200, 1800, 2400]} sizes={sizes} eager={eager} />
+  </div>
+  <div class="work-detail__label">
+    <Heading class="work-detail__title">{data.title}</Heading>
+    <p class="work-detail__en" lang="en">{data.titleEn}</p>
+    <p>
+      {data.year}<br />
+      {data.medium}、{data.sizeCm.height} × {data.sizeCm.width} cm<br />
+      {data.museum}（{data.city}）
+    </p>
+    {data.note && <p>{data.note}</p>}
+    <p class="work-detail__credit">
+      <small>{artist.data.nameEn}, <i>{data.titleEn}</i>. {data.rights.credit}.<br />
+      画像：<a href={source.url}>{source.label}</a>、{data.rights.terms}</small>
+    </p>
+  </div>
+</div>
+
+<style>
+  .work-detail { display: grid; gap: 16px; }
+  .work-detail__title { margin: 0; font-size: 1.4rem; font-weight: normal; }
+  .work-detail__en { margin: 0; color: var(--fg-muted); }
+  .work-detail__credit { color: var(--fg-muted); }
+</style>

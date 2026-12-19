@@ -26,7 +26,9 @@ npm run dev      # http://localhost:4321/art-lines/
 | `src/pages/index.astro` | エントランス |
 | `src/pages/artists.astro` | 画家一覧 |
 | `src/pages/vermeer/` | フェルメールの展示室。演出は画家ごとに自由に作る |
-| `src/pages/works/` | 作品ページ（全画家共通） |
+| `src/pages/works/` | 作品ページ（全画家共通）。直接開いたり共有したりするとき用 |
+| `src/components/WorkDialog.astro` | 作品のダイアログ（全画家共通）。展示室で作品をクリックすると開く |
+| `src/components/WorkDetail.astro` | 作品の画像とキャプション。作品ページとダイアログで共通 |
 | `src/pages/credits.astro` | 画像クレジット |
 | `src/content/artists/` | 画家のデータ。章の名前と順番もここ |
 | `src/content/works/<画家>/` | 作品のデータ。1作品1ファイル |
@@ -45,7 +47,7 @@ npm run dev      # http://localhost:4321/art-lines/
 1. `src/content/artists/<画家>.json` を作る
 2. `src/content/works/<画家>/` に作品のデータを作る
 3. `npm run images` で画像を取得する
-4. `src/pages/<画家>/index.astro` に展示室を作る。色を変えたければ `<Base theme="...">` を指定する
+4. `src/pages/<画家>/index.astro` に展示室を作る。色を変えたければ `<Base theme="...">` を指定する。作品へのリンクに `data-work={work.id}` を付け、`<WorkDialog works={works} />` を1つ置くとダイアログで開く
 
 ## 画像の利用条件
 

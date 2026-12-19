@@ -1,0 +1,129 @@
+---
+/*
+ * 作品のダイアログ（全画家共通）。展示室のページに1つ置く。
+ *   <WorkDialog works={works} />
+ * 作品へのリンクに data-work={work.id} を付けると、クリックでダイアログが開く。
+ * リンク先は作品ページのままにしておく（新しいタブで開く、JavaScriptが動かない、などのとき用）。
+ */
+import { href, type Work } from '../lib/works';
+import WorkDetail from './WorkDetail.astro';
+
+interface Props {
+  /** 並び順どおりの作品。前後の移動にも使う */
+  works: Work[];
+}
+const { works } = Astro.props;
+---
+
+<dialog class="work-dialog" aria-label="作品">
+  <button class="work-dialog__close" type="button" data-close>閉じる</button>
+  <div class="work-dialog__body" data-body></div>
+</dialog>
+
+{
+  works.map((work, i) => {
+    const prev = works[i - 1];
+    const next = works[i + 1];
+    return (
+      <template data-work-template={work.id}>
+        <WorkDetail work={work} sizes="(max-width: 900px) 100vw, 65vw" />
+        <nav class="work-dialog__nav">
+          {prev && <a href={href(`works/${prev.id}/`)} data-work={prev.id}>前：{prev.data.title}</a>}
+          {next && <a class="work-dialog__next" href={href(`works/${next.id}/`)} data-work={next.id}>次：{next.data.title}</a>}
+        </nav>
+      </template>
+    );
+  })
+}
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('dialog.work-dialog');
+  const body = dialog?.querySelector<HTMLElement>('[data-body]');
+
+  function open(id: string) {
+    const template = document.querySelector<HTMLTemplateElement>(`template[data-work-template="${CSS.escape(id)}"]`);
+    if (!dialog || !body || !template) return false;
+    body.replaceChildren(template.content.cloneNode(true));
+    body.scrollTop = 0;
+    if (!dialog.open) dialog.showModal();
+    return true;
+  }
+
+  document.addEventListener('click', (event) => {
+    // 新しいタブで開く操作は、ふつうのリンクとして扱う
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = (event.target as Element).closest<HTMLAnchorElement>('a[data-work]');
+    if (link && open(link.dataset.work!)) event.preventDefault();
+  });
+
+  dialog?.addEventListener('click', (event) => {
+    // 閉じるボタン、または作品の外側（余白）をクリックしたら閉じる
+    const target = event.target as Element;
+    if (target.closest('[data-close]') || target === dialog || target === body) dialog.close();
+  });
+</script>
+
+<style>
+  .work-dialog {
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: var(--bg);
+    color: var(--fg);
+  }
+  .work-dialog::backdrop { background: var(--bg); }
+  :global(html:has(.work-dialog[open])) { overflow: hidden; }
+
+  .work-dialog__close {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 1;
+    padding: 6px 16px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--fg);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .work-dialog__body {
+    height: 100%;
+    overflow-y: auto;
+    padding: 64px 24px 32px;
+  }
+
+  /* 広い画面：左に作品、右にキャプション */
+  .work-dialog__body :global(.work-detail) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 48px;
+    align-items: end;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  .work-dialog__body :global(.work-detail__image) { display: flex; justify-content: center; }
+  .work-dialog__body :global(.work-detail__image img) {
+    width: auto;
+    max-height: calc(100dvh - 140px);
+    object-fit: contain;
+  }
+
+  .work-dialog__nav {
+    display: flex;
+    gap: 24px;
+    max-width: 1400px;
+    margin: 32px auto 0;
+  }
+  .work-dialog__next { margin-left: auto; }
+
+  /* 狭い画面：作品の下にキャプション */
+  @media (max-width: 900px) {
+    .work-dialog__body :global(.work-detail) { grid-template-columns: 1fr; gap: 24px; }
+    .work-dialog__body :global(.work-detail__image img) { max-height: 70dvh; }
+  }
+</style>

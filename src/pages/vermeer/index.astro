@@ -2,6 +2,7 @@
 // フェルメール専用の展示室。演出は画家ごとにこのファイルで自由に変える。
 import { getEntry } from 'astro:content';
 import Artwork from '../../components/Artwork.astro';
+import WorkDialog from '../../components/WorkDialog.astro';
 import Base from '../../layouts/Base.astro';
 import { href, worksOf } from '../../lib/works';
 
@@ -23,7 +24,7 @@ const works = await worksOf('vermeer');
             .filter((work) => work.data.chapter === chapter.id)
             .map((work) => (
               <li>
-                <a href={href(`works/${work.id}/`)}>
+                <a href={href(`works/${work.id}/`)} data-work={work.id}>
                   <Artwork work={work} widths={[300, 600, 900]} sizes="(max-width: 600px) 45vw, 260px" />
                   {work.data.title}
                 </a>
@@ -35,6 +36,8 @@ const works = await worksOf('vermeer');
       </section>
     ))
   }
+
+  <WorkDialog works={works} />
 </Base>
 
 <style>
