@@ -1,0 +1,63 @@
+/*
+ * 色のテーマ。ページの色はここの変数だけを使い、色を直接書かない。
+ *   --bg        背景
+ *   --fg        文字
+ *   --fg-muted  補足の文字（英題、年代、所蔵など）
+ *   --line      罫線、枠
+ *   --surface   背景から一段浮いた面（画像がないときの枠など）
+ * テーマを足すときは、ここにブロックを足し、src/lib/theme.ts の themes にも名前を足す。
+ */
+
+/* A 墨：わずかに暖かい黒 */
+[data-theme='sumi'] {
+  --bg: #151413;
+  --fg: #e9e4da;
+  --fg-muted: #9c958a;
+  --line: #3a3733;
+  --surface: #23211f;
+}
+
+/* B チャコール：明るめのグレー */
+[data-theme='charcoal'] {
+  --bg: #2b2a28;
+  --fg: #ece8e0;
+  --fg-muted: #a8a299;
+  --line: #4a4844;
+  --surface: #393735;
+}
+
+/* C 冷たい黒：わずかに青み */
+[data-theme='cool'] {
+  --bg: #111419;
+  --fg: #e3e6ea;
+  --fg-muted: #8d949e;
+  --line: #2f343c;
+  --surface: #1d2128;
+}
+
+/* D 深緑：美術館の壁色 */
+[data-theme='green'] {
+  --bg: #1b2420;
+  --fg: #e8e6dc;
+  --fg-muted: #98a097;
+  --line: #36423c;
+  --surface: #26302b;
+}
+
+/* E 濃紺 */
+[data-theme='navy'] {
+  --bg: #141a26;
+  --fg: #e6e5e0;
+  --fg-muted: #939aa8;
+  --line: #2e3647;
+  --surface: #1f2634;
+}
+
+/* F ボルドー */
+[data-theme='bordeaux'] {
+  --bg: #2a1719;
+  --fg: #ede4dc;
+  --fg-muted: #ab9a95;
+  --line: #4a3134;
+  --surface: #372123;
+}

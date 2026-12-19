@@ -31,13 +31,21 @@ npm run dev      # http://localhost:4321/art-lines/
 | `src/content/artists/` | 画家のデータ。章の名前と順番もここ |
 | `src/content/works/<画家>/` | 作品のデータ。1作品1ファイル |
 | `src/assets/works/<画家>/` | 作品の画像（`npm run images` が保存する） |
+| `src/styles/themes.css` | 色のテーマ。ページの色はここの変数だけを使う |
+| `src/lib/theme.ts` | サイト共通のテーマ（`siteTheme`）とテーマの一覧 |
+
+## 色のテーマ
+
+- サイト全体の色を変える：`src/lib/theme.ts` の `siteTheme` を書き換える（いまは `sumi`）
+- 画家の展示室だけ変える：`<Base theme="navy">` のように指定する
+- 使える名前：`sumi`（墨）、`charcoal`（チャコール）、`cool`（冷たい黒）、`green`（深緑）、`navy`（濃紺）、`bordeaux`（ボルドー）
 
 ## 画家を増やす
 
 1. `src/content/artists/<画家>.json` を作る
 2. `src/content/works/<画家>/` に作品のデータを作る
 3. `npm run images` で画像を取得する
-4. `src/pages/<画家>/index.astro` に展示室を作る
+4. `src/pages/<画家>/index.astro` に展示室を作る。色を変えたければ `<Base theme="...">` を指定する
 
 ## 画像の利用条件
 

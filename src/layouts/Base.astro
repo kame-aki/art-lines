@@ -1,15 +1,19 @@
 ---
+import '../styles/themes.css';
+import { siteTheme, type Theme } from '../lib/theme';
 import { href } from '../lib/works';
 
 interface Props {
   title?: string;
   nav?: boolean;
+  /** このページだけ色のテーマを変える。省略するとサイト共通のテーマ */
+  theme?: Theme;
 }
-const { title, nav = true } = Astro.props;
+const { title, nav = true, theme = siteTheme } = Astro.props;
 ---
 
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-theme={theme}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
@@ -32,9 +36,11 @@ const { title, nav = true } = Astro.props;
 <style is:global>
   /* デザインはこれから。いまは読める程度の最低限だけ。 */
   * { box-sizing: border-box; }
+  html { color-scheme: dark; background: var(--bg); color: var(--fg); }
   body { margin: 0 auto; max-width: 1100px; padding: 16px; font-family: system-ui, sans-serif; line-height: 1.7; }
+  a { color: inherit; text-decoration-color: var(--fg-muted); text-underline-offset: 0.2em; }
   nav { display: flex; gap: 16px; margin-bottom: 24px; }
   img { max-width: 100%; height: auto; display: block; }
   table { border-collapse: collapse; width: 100%; }
-  th, td { border-bottom: 1px solid #ccc; padding: 8px; text-align: left; vertical-align: top; }
+  th, td { border-bottom: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
 </style>
