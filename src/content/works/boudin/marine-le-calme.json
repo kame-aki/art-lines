@@ -1,0 +1,27 @@
+{
+  "artist": "boudin",
+  "chapter": "sky",
+  "order": 260,
+  "title": "海景、凪",
+  "titleEn": "Seascape, Calm",
+  "year": "1882年",
+  "medium": "油彩・カンヴァス",
+  "sizeCm": {
+    "height": 47,
+    "width": 63
+  },
+  "museum": "アジャン美術館",
+  "city": "アジャン",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée des Beaux-Arts d'Agen",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "(Agen) Marine - le calme 1882 - Eugène Boudin - Musée des Beaux-Arts d'Agen.jpg",
+    "sha1": "db9ffa6e6127af450d176bd2fb353dad6c0428f1",
+    "from": "Commons利用者の撮影"
+  }
+}
