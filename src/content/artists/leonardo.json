@@ -11,9 +11,9 @@
   "summary": "1452年にフィレンツェ近郊のヴィンチ村で生まれ、1519年にフランスのアンボワーズで亡くなった画家。ヴェロッキオの工房で学び、ミラノ公スフォルツァ家に仕えた。解剖や自然の観察を絵に生かし、輪郭を煙のようにぼかすスフマートの技法で人物を描いた。完成させた絵は少なく、いまレオナルドの作と認められている絵は20点に満たない。",
   "font": "Cinzel",
   "banner": {
-    "work": "leonardo/lady-with-an-ermine",
+    "work": "leonardo/mona-lisa",
     "layout": "placed",
-    "position": "86% 36%",
+    "position": "86% 20%",
     "zoom": 2,
     "place": "bottom-left",
     "tone": "light"
