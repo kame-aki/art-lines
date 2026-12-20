@@ -15,6 +15,8 @@ const open = data.status === 'open';
 const Tag = open ? 'a' : 'div';
 const { layout, position, zoom, place, tone, fill, fade, width, wide } = data.banner;
 const placed = layout === 'placed';
+// PC幅で絵がバナーの幅からはみ出すか。はみ出すときはバナーの左右の端でも溶かす
+const bleed = !!wide && parseFloat(wide.width) > 100;
 
 // バナーの高さの上限（下の .banner の height と合わせる）
 const maxHeight = 240;
@@ -47,7 +49,7 @@ const sizes =
 ---
 
 <Tag
-  class:list={['banner', ...place.split('-'), tone, { coming: !open, placed }]}
+  class:list={['banner', ...place.split('-'), tone, { coming: !open, placed, bleed }]}
   href={open ? href(`${artist.id}/`) : undefined}
   style={placed && fill ? `background: ${fill}` : undefined}
 >
@@ -116,8 +118,16 @@ const sizes =
   .banner.placed img.sized { width: var(--w); height: auto; }
   /* wide：PC幅では、絵の位置と幅を差し替える（上の wideFrom と合わせる） */
   @media (min-width: 768px) {
+    /* 絵がバナーからはみ出すとき、左右の端で絵が切れて見えないよう、左右の端も溶かす */
+    .banner.placed.bleed .art {
+      mask-image:
+        linear-gradient(transparent, #000 12%, #000 65%, transparent),
+        linear-gradient(to right, transparent, #000 8%, #000 80%, transparent);
+      mask-composite: intersect;
+    }
     .banner.placed img.wide {
       width: var(--w-wide);
+      max-width: none;
       height: auto;
       left: calc(var(--x-wide) * 100%);
       top: calc(var(--y-wide) * 100%);

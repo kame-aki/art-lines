@@ -53,6 +53,7 @@ const artists = defineCollection({
       width: z.string().regex(/^\d+(\.\d+)?%$/).optional(),
       // placed のとき、PC幅（768px以上）でだけ使う position と width。スマホとPCで構図を変えたいときに使う
       wide: z.object({ position: z.string(), width: z.string().regex(/^\d+(\.\d+)?%$/) }).optional(),
+      // （wide.width は 100% を超えてもよい。はみ出した分はバナーの左右の端で溶かす）
       // placed のとき、絵の上下をぼかす強さ。1 で標準、小さいほどぼかしが薄く、絵の上下まではっきり見える
       fade: z.number().gt(0).max(1).default(1),
       // placed のとき、絵のまわりを塗る色。省略するとグループの背景がそのまま見える
