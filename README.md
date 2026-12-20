@@ -63,8 +63,9 @@ npm run dev      # http://localhost:4321/art-lines/
 | `nameNative`、`lang` | 出身の言語での名前と、その言語（`nl`、`fr` など）。バナーに大きく出す |
 | `font` | 名前のフォント。`src/styles/fonts.css` で読み込んだ名前を書く。足すときは `npm install @fontsource/<名前>` して、そこに `@import` を足す |
 | `banner.work` | 使う作品（`vermeer/girl-with-a-pearl-earring` など）。切り抜くので、改変禁止の作品は使わない |
-| `banner.position` | 絵のどこを見せるか。`横 縦` の割合で、縦は `0%` で上端、`100%` で下端 |
-| `banner.zoom` | 拡大する倍率（省略すると1）。`position` の点を中心に拡大する。顔などに名前がかぶるとき、絵を寄せて空いたところを作る |
+| `banner.position` | 絵のどこを見せるか。`横 縦` の割合で、縦は `0%` で上端、`100%` で下端。`fill` があるときは、絵をバナーのどこに置くか（`100% 38%` なら右端） |
+| `banner.zoom` | 拡大する倍率（省略すると1）。`position` の点を中心に拡大する。顔などに名前がかぶるとき、絵を寄せて空いたところを作る。`fill` があるときは、絵の高さがバナーの高さの何倍か |
+| `banner.fill` | 省略できる。書くと、絵を横幅いっぱいに敷かず縮めて置き、残りをこの色で塗る。絵の端はこの色へ溶ける。絵の背景の色（フェルメールなら `#262013`）にすると自然につながる |
 | `banner.place` | 名前を置く場所。`top-left`、`top-right`、`bottom-left`、`bottom-right` |
 | `banner.tone` | 名前の色。暗い絵の上は `light`、明るい絵の上は `dark` |
 

@@ -37,9 +37,13 @@ const artists = defineCollection({
     banner: z.object({
       work: reference('works'),
       // 絵のどこを見せるか（CSS の object-position）。縦が 0% で上端、100% で下端
+      // fill があるときは、絵をバナーのどこに置くか。横が 0% で左端、100% で右端
       position: z.string(),
       // 拡大する倍率。position の点を中心に拡大する。名前を絵の空いたところに置きたいときに使う
+      // fill があるときは、絵の高さがバナーの高さの何倍か
       zoom: z.number().min(1).default(1),
+      // 絵を横幅いっぱいに敷かず、縮めて置き、残りをこの色で塗る。絵の背景の色にすると自然につながる
+      fill: z.string().optional(),
       // 名前を置く場所
       place: z.enum(['top-left', 'top-right', 'bottom-left', 'bottom-right']),
       // 名前の色。light は暗い絵の上、dark は明るい絵の上
