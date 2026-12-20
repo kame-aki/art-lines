@@ -49,6 +49,8 @@ const artists = defineCollection({
       // 拡大する倍率。position の点を中心に拡大する。名前を絵の空いたところに置きたいときに使う
       // placed のときは、絵の高さがバナーの高さの何倍か
       zoom: z.number().min(1).default(1),
+      // placed のとき、絵の幅をバナーの幅の割合で決める（50% など）。書くと zoom の代わりにこちらを使う
+      width: z.string().regex(/^\d+(\.\d+)?%$/).optional(),
       // placed のとき、絵の上下をぼかす強さ。1 で標準、小さいほどぼかしが薄く、絵の上下まではっきり見える
       fade: z.number().gt(0).max(1).default(1),
       // placed のとき、絵のまわりを塗る色。省略するとグループの背景がそのまま見える

@@ -13,20 +13,22 @@ const work = (await getEntry(data.banner.work))!;
 const image = imageOf(work);
 const open = data.status === 'open';
 const Tag = open ? 'a' : 'div';
-const { layout, position, zoom, place, tone, fill, fade } = data.banner;
+const { layout, position, zoom, place, tone, fill, fade, width } = data.banner;
 const placed = layout === 'placed';
 
 // バナーの高さの上限（下の .banner の height と合わせる）
 const maxHeight = 240;
 const [x, y] = position.split(' ').map((v) => parseFloat(v) / 100);
 const imageStyle = placed
-  ? // 絵を縮めて置く。高さはバナーの zoom 倍、置く場所は position
-    `--zoom: ${zoom}; --x: ${x}; --y: ${y}; --fade: ${fade}`
+  ? // 絵を縮めて置く。高さはバナーの zoom 倍（width があれば、幅をバナーの width にする）、置く場所は position
+    `--x: ${x}; --y: ${y}; --fade: ${fade}; ` + (width ? `width: ${width}; height: auto` : `--zoom: ${zoom}`)
   : // 絵を横幅いっぱいに敷き、position の点を中心に zoom 倍する
     `object-position: ${position}; transform-origin: ${position}; transform: scale(${zoom})`;
 const sizes =
   placed && image
-    ? `${Math.round(maxHeight * zoom * (image.width / image.height))}px`
+    ? width
+      ? `(max-width: 1100px) ${parseFloat(width)}vw, ${Math.round((1100 * parseFloat(width)) / 100)}px`
+      : `${Math.round(maxHeight * zoom * (image.width / image.height))}px`
     : `(max-width: 1100px) ${Math.round(100 * zoom)}vw, ${Math.round(1100 * zoom)}px`;
 ---
 
