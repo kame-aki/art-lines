@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "milan",
+  "order": 120,
+  "title": "ミラノの貴婦人の肖像",
+  "titleEn": "La Belle Ferronnière",
+  "year": "1490–1497年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 63,
+    "width": 45
+  },
+  "museum": "ルーヴル美術館",
+  "city": "パリ",
+  "note": "「ラ・ベル・フェロニエール」とも呼ばれる。モデルはわかっていない。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée du Louvre, Paris",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Portrait of a Woman - Leonardo da Vinci - Louvre INV 778.jpg",
+    "sha1": "e7c909593db76114a544e660599652655cd8d67c",
+    "from": "Commons利用者の撮影"
+  }
+}

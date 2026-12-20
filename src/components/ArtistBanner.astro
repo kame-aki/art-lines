@@ -100,7 +100,8 @@ const sizes =
   .banner.placed .text { max-width: 50%; }
   .banner.coming img { filter: grayscale(1) brightness(0.6); }
   .text { position: relative; display: grid; gap: 2px; padding: clamp(16px, 3vw, 32px); }
-  .name { font-size: clamp(28px, 5.4vw, 56px); line-height: 1.1; }
+  /* 折り返すときは行の長さをそろえる（Leonardo / da Vinci のように） */
+  .name { font-size: clamp(28px, 5.4vw, 56px); line-height: 1.1; text-wrap: balance; }
   .meta { font-size: 13px; letter-spacing: 0.08em; opacity: 0.85; }
 
   /* 暗い絵の上は明るい文字、明るい絵の上は暗い文字。色はテーマの変数から取る */

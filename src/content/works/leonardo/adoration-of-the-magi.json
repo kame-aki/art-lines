@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "florence",
+  "order": 70,
+  "title": "東方三博士の礼拝",
+  "titleEn": "Adoration of the Magi",
+  "year": "1481–1482年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 243,
+    "width": 246
+  },
+  "museum": "ウフィツィ美術館",
+  "city": "フィレンツェ",
+  "note": "フィレンツェ郊外の修道院の祭壇画として注文されたが、レオナルドがミラノへ移ったため、下塗りの段階で残された。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Gallerie degli Uffizi, Florence",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Leonardo da Vinci - Adorazione dei Magi - Google Art Project.jpg",
+    "sha1": "7ee2ab96f7a45f813e8da8e09f36736e7dc81014",
+    "from": "Google Arts & Culture"
+  }
+}

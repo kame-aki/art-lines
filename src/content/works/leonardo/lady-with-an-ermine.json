@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "milan",
+  "order": 100,
+  "title": "白貂を抱く貴婦人",
+  "titleEn": "Lady with an Ermine",
+  "year": "1489–1491年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 54,
+    "width": 40.3
+  },
+  "museum": "チャルトリスキ美術館",
+  "city": "クラクフ",
+  "note": "ミラノ公ルドヴィーコ・スフォルツァの愛人、チェチリア・ガッレラーニの肖像とされる。白貂はルドヴィーコの紋章でもあった。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Czartoryski Museum, National Museum in Kraków",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Lady with an Ermine - Leonardo da Vinci - Google Art Project.jpg",
+    "sha1": "bad2a6fa707a2cb41d0089b75d76fe4093d061a0",
+    "from": "Google Arts & Culture"
+  }
+}

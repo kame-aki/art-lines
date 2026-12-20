@@ -1,0 +1,27 @@
+{
+  "artist": "leonardo",
+  "chapter": "florence",
+  "order": 20,
+  "title": "受胎告知",
+  "titleEn": "Annunciation",
+  "year": "1472–1476年頃",
+  "medium": "油彩・テンペラ・板",
+  "sizeCm": {
+    "height": 98,
+    "width": 217
+  },
+  "museum": "ウフィツィ美術館",
+  "city": "フィレンツェ",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Gallerie degli Uffizi, Florence",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Annunciation (Leonardo c. 1472–1476).jpg",
+    "sha1": "302cec07897e583e4fe7938c6ae30ed3c9786309",
+    "from": "Commons利用者の撮影"
+  }
+}

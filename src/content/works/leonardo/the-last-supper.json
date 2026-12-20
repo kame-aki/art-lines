@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "milan",
+  "order": 130,
+  "title": "最後の晩餐",
+  "titleEn": "The Last Supper",
+  "year": "1495–1498年",
+  "medium": "テンペラ・油彩・漆喰（壁画）",
+  "sizeCm": {
+    "height": 460,
+    "width": 880
+  },
+  "museum": "サンタ・マリア・デッレ・グラツィエ修道院",
+  "city": "ミラノ",
+  "note": "修道院の食堂の壁画。フレスコではなく乾いた漆喰に描いたため、完成から間もなく剝落が始まった。1999年まで20年あまりの修復が行われた。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Santa Maria delle Grazie, Milan",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Last Supper by Leonardo da Vinci.jpg",
+    "sha1": "7068119497c0f47bc10113b21b7be5a7b6091a07",
+    "from": "Commons利用者の作成"
+  }
+}

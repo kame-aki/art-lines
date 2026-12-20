@@ -9,6 +9,9 @@
 /* ブーダン：19世紀フランスのディド体を思わせる書体 */
 @import '@fontsource/gfs-didot/latin-400.css';
 
+/* レオナルド：古代ローマの碑文の大文字。15世紀イタリアの人文主義者が手本にし、復活させた字形 */
+@import '@fontsource/cinzel/latin-400.css';
+
 /* 画家一覧のグループの見出し。和文はしっぽり明朝、欧文と数字は Cormorant Garamond */
 /* 和文は文字の範囲ごとに分かれていて、ページで使う文字の分だけ読み込まれる */
 @import '@fontsource/shippori-mincho/400.css';

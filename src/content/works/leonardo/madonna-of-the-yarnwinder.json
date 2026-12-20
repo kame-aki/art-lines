@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "late",
+  "order": 150,
+  "title": "糸巻きの聖母",
+  "titleEn": "Madonna of the Yarnwinder",
+  "year": "1501年以降",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 48.3,
+    "width": 36.9
+  },
+  "museum": "スコットランド国立美術館",
+  "city": "エディンバラ",
+  "note": "バクルー公爵家の所蔵。幼いキリストが、十字架の形をした糸巻きを見つめる。レオナルドと工房の共作と考えられている。",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC",
+    "credit": "The Duke of Buccleuch & Queensberry, on loan to the National Galleries of Scotland",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Leonardo da Vinci - Madonna of the Yarnwinder, Buccleuch version.jpg",
+    "sha1": "bc712ab49a041f2357c3806f741eaad4541ec886",
+    "from": "National Galleries of Scotland"
+  }
+}

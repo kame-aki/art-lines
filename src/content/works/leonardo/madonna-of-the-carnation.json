@@ -1,0 +1,27 @@
+{
+  "artist": "leonardo",
+  "chapter": "florence",
+  "order": 30,
+  "title": "カーネーションの聖母",
+  "titleEn": "Madonna of the Carnation",
+  "year": "1473–1478年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 62,
+    "width": 47.5
+  },
+  "museum": "アルテ・ピナコテーク",
+  "city": "ミュンヘン",
+  "rights": {
+    "level": "free",
+    "terms": "CC BY-SA 4.0",
+    "credit": "Bayerische Staatsgemäldesammlungen – Alte Pinakothek München",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "LEONARDO-DA-VINCI - MADONNA-MIT-DER-NELKE-7779 917154 BSTGS.jpg",
+    "sha1": "6c66f42d388c7189c73e3f09289913720714f87e",
+    "from": "Bayerische Staatsgemäldesammlungen"
+  }
+}

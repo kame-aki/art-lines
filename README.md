@@ -1,6 +1,6 @@
 # art-lines
 
-画家の作品と歴史を、展覧会のように流し見するサイト。いまの画家はフェルメール（36点）とウジェーヌ・ブーダン（56点）。
+画家の作品と歴史を、展覧会のように流し見するサイト。いまの画家はレオナルド・ダ・ヴィンチ（19点）、フェルメール（36点）、ウジェーヌ・ブーダン（56点）。
 
 公開先：https://kame-aki.github.io/art-lines/
 
@@ -26,6 +26,7 @@ npm run dev      # http://localhost:4321/art-lines/
 | `src/pages/index.astro` | エントランス |
 | `src/pages/artists.astro` | 画家一覧。グループ（バロック、印象派など）ごとに、画家のバナーを並べる |
 | `src/components/ArtistBanner.astro` | 画家一覧のバナー。絵を横長に切り抜き、出身の言語の名前を重ねる |
+| `src/pages/leonardo/` | レオナルドの展示室（深緑のテーマ） |
 | `src/pages/vermeer/` | フェルメールの展示室。演出は画家ごとに自由に作る |
 | `src/pages/boudin/` | ブーダンの展示室（濃紺のテーマ） |
 | `src/pages/works/` | 作品ページ（全画家共通）。直接開いたり共有したりするとき用 |
@@ -90,10 +91,11 @@ PCとスマホでは見える範囲が違うので、両方の幅で確かめる
 
 | 値 | 点数 | 意味 |
 |---|---|---|
-| `free` | 13 | CC0やパブリックドメイン。自由に使える |
-| `noncommercial` | 9 | 非営利のみ。**広告や販売を始めるなら外す** |
-| `commons` | 14 | 所蔵館は自由利用を認めていないか、条件を確認できていない。Wikimedia Commonsの「パブリックドメイン」の表記による |
+| `free` | 42 | CC0やパブリックドメイン、CC BY-SA。自由に使える（CC BY-SAはクレジットの表示が必要） |
+| `noncommercial` | 13 | 非営利のみ。**広告や販売を始めるなら外す** |
+| `commons` | 56 | 所蔵館は自由利用を認めていないか、条件を確認できていない。Wikimedia Commonsの「パブリックドメイン」の表記による |
 
 - `rights.confirmed` が `false` の作品は、所蔵館の公式ページで条件をまだ確認していない
-- ロンドンの2点（`young-woman-standing-at-a-virginal`、`young-woman-seated-at-a-virginal`）は改変禁止（CC BY-NC-ND）とされているので、切り抜きや加工をしない
+- ロンドンのナショナル・ギャラリーの3点（フェルメールの`young-woman-standing-at-a-virginal`、`young-woman-seated-at-a-virginal`、レオナルドの`virgin-of-the-rocks-london`）は改変禁止（CC BY-NC-ND）とされているので、切り抜きや加工をしない
+- イタリアの美術館・教会にある作品（レオナルドのウフィツィ、アンブロジアーナ、パルマ、最後の晩餐など）は、パブリックドメインでも、イタリアの文化財法で営利目的の複製に所蔵館の許可が要るとされる。**広告や販売を始めるなら外すか、許可を取る**
 - 画像はこのリポジトリのコードとは別の扱い。再利用するときは作品ごとの条件に従う

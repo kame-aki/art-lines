@@ -1,0 +1,27 @@
+{
+  "artist": "leonardo",
+  "chapter": "florence",
+  "order": 60,
+  "title": "ブノワの聖母",
+  "titleEn": "Benois Madonna",
+  "year": "1478–1480年頃",
+  "medium": "油彩・カンヴァス（板から移し替え）",
+  "sizeCm": {
+    "height": 49.5,
+    "width": 33
+  },
+  "museum": "エルミタージュ美術館",
+  "city": "サンクトペテルブルク",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "The State Hermitage Museum, St. Petersburg",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Leonardo, Madonna Benois.JPG",
+    "sha1": "d6da498e3f588dbc6666c3c35f429c98483645ed",
+    "from": "書籍からのスキャン"
+  }
+}

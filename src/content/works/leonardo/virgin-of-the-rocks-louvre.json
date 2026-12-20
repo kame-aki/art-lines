@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "milan",
+  "order": 90,
+  "title": "岩窟の聖母（ルーヴル版）",
+  "titleEn": "Virgin of the Rocks",
+  "year": "1483–1486年頃",
+  "medium": "油彩・カンヴァス（板から移し替え）",
+  "sizeCm": {
+    "height": 199,
+    "width": 122
+  },
+  "museum": "ルーヴル美術館",
+  "city": "パリ",
+  "note": "ミラノの信心会が礼拝堂の祭壇画として注文した。報酬をめぐる争いのあと、のちにロンドン版が描かれた。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée du Louvre, Paris",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Leonardo Da Vinci - Vergine delle Rocce (Louvre).jpg",
+    "sha1": "14d3eed789e4a45c1de84deac587e9b1ac41d172",
+    "from": "Gallerix"
+  }
+}

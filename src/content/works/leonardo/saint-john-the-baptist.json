@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "late",
+  "order": 190,
+  "title": "洗礼者聖ヨハネ",
+  "titleEn": "Saint John the Baptist",
+  "year": "1508–1519年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 72.9,
+    "width": 56.3
+  },
+  "museum": "ルーヴル美術館",
+  "city": "パリ",
+  "note": "最晩年の作品とされる。闇の中から現れた聖ヨハネが、天を指して微笑む。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée du Louvre, Paris",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Leonardo da Vinci - Saint John the Baptist C2RMF retouched.jpg",
+    "sha1": "3cb7db316313cd53535cd7a5c39583b08904c358",
+    "from": "C2RMF"
+  }
+}

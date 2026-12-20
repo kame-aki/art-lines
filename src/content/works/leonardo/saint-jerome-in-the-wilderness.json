@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "florence",
+  "order": 80,
+  "title": "荒野の聖ヒエロニムス",
+  "titleEn": "Saint Jerome in the Wilderness",
+  "year": "1480–1482年頃",
+  "medium": "油彩・テンペラ・板",
+  "sizeCm": {
+    "height": 103,
+    "width": 75
+  },
+  "museum": "ヴァティカン美術館",
+  "city": "ヴァティカン",
+  "note": "未完成の作品。19世紀に、切り分けられて別々に見つかった板をつなぎ合わせた。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musei Vaticani, Vatican City",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Saint Jerome Leonardo - image only (Q972196).jpg",
+    "sha1": "c770a040e43fd669e1489a3bf8f0e45ede787f85",
+    "from": "Commons利用者の撮影"
+  }
+}

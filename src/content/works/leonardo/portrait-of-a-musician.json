@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "milan",
+  "order": 110,
+  "title": "音楽家の肖像",
+  "titleEn": "Portrait of a Musician",
+  "year": "1483–1487年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 44.7,
+    "width": 32
+  },
+  "museum": "アンブロジアーナ絵画館",
+  "city": "ミラノ",
+  "note": "レオナルドが描いた男性の肖像画として、ただ一つ残るもの。手に楽譜を持つ。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Veneranda Biblioteca Ambrosiana, Milan",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Leonardo da Vinci - Portrait of a Musician - Pinacoteca Ambrosiana.jpg",
+    "sha1": "98434dee43083cc099fc397f959fa59d0b993c7f",
+    "from": "Veneranda Biblioteca Ambrosiana"
+  }
+}

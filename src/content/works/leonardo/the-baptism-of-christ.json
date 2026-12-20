@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "florence",
+  "order": 10,
+  "title": "キリストの洗礼",
+  "titleEn": "The Baptism of Christ",
+  "year": "1470–1475年頃",
+  "medium": "油彩・テンペラ・板",
+  "sizeCm": {
+    "height": 177,
+    "width": 151
+  },
+  "museum": "ウフィツィ美術館",
+  "city": "フィレンツェ",
+  "note": "師ヴェロッキオの工房の作品。左端の天使と背景の風景を、若いレオナルドが描いたとされる。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Gallerie degli Uffizi, Florence",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Verrocchio and Leonardo, Baptism of Christ, c1470-75, Uffizi.jpg",
+    "sha1": "968b416f5e89f14ad2190e0a9317edb3f982dc87",
+    "from": "Commons利用者の撮影"
+  }
+}

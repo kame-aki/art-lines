@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "milan",
+  "order": 140,
+  "title": "岩窟の聖母（ロンドン版）",
+  "titleEn": "The Virgin of the Rocks",
+  "year": "1491/2–1499年、1506–1508年",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 189.5,
+    "width": 120
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ロンドン",
+  "note": "ルーヴル版と同じ構図の2枚目。弟子の手も入っているとされる。",
+  "rights": {
+    "level": "noncommercial",
+    "terms": "CC BY-NC-ND",
+    "credit": "The National Gallery, London",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Leonardo da Vinci - Vergine delle Rocce (National Gallery London).jpg",
+    "sha1": "55cbfa56bb5285ce3d0b6fed952547fe7a9696f6",
+    "from": "The National Gallery, London"
+  }
+}

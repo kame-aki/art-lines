@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "late",
+  "order": 170,
+  "title": "聖アンナと聖母子",
+  "titleEn": "The Virgin and Child with Saint Anne",
+  "year": "1503–1519年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 168,
+    "width": 130
+  },
+  "museum": "ルーヴル美術館",
+  "city": "パリ",
+  "note": "聖母の母アンナの膝に聖母が座り、子羊と戯れるキリストへ手を伸ばす。この作品も晩年まで手元に置いた。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée du Louvre, Paris",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "La Vierge, l'Enfant Jésus et sainte Anne, by Leonardo da Vinci, from C2RMF.jpg",
+    "sha1": "13a31805a2a5407cf8b29a9358446da4c71624bc",
+    "from": "C2RMF"
+  }
+}

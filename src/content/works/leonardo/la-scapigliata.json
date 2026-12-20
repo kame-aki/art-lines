@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "late",
+  "order": 180,
+  "title": "ほつれ髪の女",
+  "titleEn": "La Scapigliata",
+  "year": "1500–1510年頃",
+  "medium": "土性顔料・鉛白・板",
+  "sizeCm": {
+    "height": 24.6,
+    "width": 21
+  },
+  "museum": "パルマ国立美術館",
+  "city": "パルマ",
+  "note": "小さな板に、褐色の絵の具と白で描いた習作。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Complesso Monumentale della Pilotta, Parma",
+    "confirmed": false
+  },
+  "source": {
+    "type": "commons",
+    "file": "Head of a Young Woman, called \"Scapiliata\".jpg",
+    "sha1": "0cb00028ea7630db67adca42a2c717391ff06fee",
+    "from": "Shanghai Museum"
+  }
+}

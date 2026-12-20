@@ -1,0 +1,27 @@
+{
+  "artist": "leonardo",
+  "chapter": "florence",
+  "order": 40,
+  "title": "ジネヴラ・デ・ベンチ",
+  "titleEn": "Ginevra de' Benci",
+  "year": "1474–1478年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 38.1,
+    "width": 37
+  },
+  "museum": "ナショナル・ギャラリー",
+  "city": "ワシントン",
+  "note": "フィレンツェの銀行家の娘。背後の杜松（ジネプロ）は、名前のジネヴラにかけている。板の下部は後に切り取られている。",
+  "rights": {
+    "level": "free",
+    "terms": "CC0",
+    "credit": "National Gallery of Art, Washington",
+    "confirmed": true
+  },
+  "source": {
+    "type": "nga",
+    "objectId": 50724,
+    "uuid": "8f29e3c9-a289-4d53-abf0-31a66e9e98fa"
+  }
+}

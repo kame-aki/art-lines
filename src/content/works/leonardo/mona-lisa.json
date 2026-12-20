@@ -1,0 +1,28 @@
+{
+  "artist": "leonardo",
+  "chapter": "late",
+  "order": 160,
+  "title": "モナ・リザ",
+  "titleEn": "Mona Lisa",
+  "year": "1503–1519年頃",
+  "medium": "油彩・板",
+  "sizeCm": {
+    "height": 79.4,
+    "width": 53.4
+  },
+  "museum": "ルーヴル美術館",
+  "city": "パリ",
+  "note": "フィレンツェの商人の妻、リザ・ゲラルディーニの肖像とされる。レオナルドは手放さず、フランスへも持って行き、最晩年まで手を入れ続けた。",
+  "rights": {
+    "level": "commons",
+    "terms": "パブリックドメイン（Wikimedia Commonsの表記）",
+    "credit": "Musée du Louvre, Paris",
+    "confirmed": true
+  },
+  "source": {
+    "type": "commons",
+    "file": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+    "sha1": "4ba2f28c16b265bcde00336a8e0b1251e4a258da",
+    "from": "C2RMF"
+  }
+}
