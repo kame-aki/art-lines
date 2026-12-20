@@ -2,19 +2,16 @@
 import { getCollection } from 'astro:content';
 import ArtistBanner from '../components/ArtistBanner.astro';
 import Base from '../layouts/Base.astro';
-import { worksOf } from '../lib/works';
 import '../styles/fonts.css';
 
 const movements = (await getCollection('movements')).sort((a, b) => a.data.order - b.data.order);
-const artists = await Promise.all(
-  (await getCollection('artists')).map(async (artist) => ({ artist, count: (await worksOf(artist.id)).length })),
-);
+const artists = await getCollection('artists');
 const groups = movements
   .map((movement) => ({
     movement,
     artists: artists
-      .filter(({ artist }) => artist.data.movement.id === movement.id)
-      .sort((a, b) => a.artist.data.born - b.artist.data.born),
+      .filter((artist) => artist.data.movement.id === movement.id)
+      .sort((a, b) => a.data.born - b.data.born),
   }))
   .filter((group) => group.artists.length > 0);
 ---
@@ -31,9 +28,9 @@ const groups = movements
           </p>
         </header>
         <ul>
-          {artists.map(({ artist, count }) => (
+          {artists.map((artist) => (
             <li>
-              <ArtistBanner artist={artist} count={count} />
+              <ArtistBanner artist={artist} />
             </li>
           ))}
         </ul>

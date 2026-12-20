@@ -6,9 +6,8 @@ import { href, imageOf } from '../lib/works';
 
 interface Props {
   artist: CollectionEntry<'artists'>;
-  count: number;
 }
-const { artist, count } = Astro.props;
+const { artist } = Astro.props;
 const { data } = artist;
 const work = (await getEntry(data.banner.work))!;
 const image = imageOf(work);
@@ -48,9 +47,7 @@ const sizes =
   }
   <span class="text">
     <span class="name" lang={data.lang} style={`font-family: '${data.font}', serif`}>{data.nameNative}</span>
-    <span class="meta">
-      {data.born}–{data.died}　{open ? `${count}点` : '準備中'}
-    </span>
+    {!open && <span class="meta">準備中</span>}
   </span>
 </Tag>
 
@@ -86,11 +83,12 @@ const sizes =
     mask-image: linear-gradient(
       to right,
       transparent,
-      rgb(0 0 0 / 0.15) 12%,
-      rgb(0 0 0 / 0.5) 25%,
-      rgb(0 0 0 / 0.85) 38%,
-      #000 48%,
-      #000 94%,
+      rgb(0 0 0 / 0.08) 12%,
+      rgb(0 0 0 / 0.25) 24%,
+      rgb(0 0 0 / 0.5) 36%,
+      rgb(0 0 0 / 0.8) 46%,
+      #000 55%,
+      #000 92%,
       transparent
     );
   }
