@@ -13,7 +13,7 @@ const work = (await getEntry(data.banner.work))!;
 const image = imageOf(work);
 const open = data.status === 'open';
 const Tag = open ? 'a' : 'div';
-const { layout, position, zoom, place, tone, fill } = data.banner;
+const { layout, position, zoom, place, tone, fill, fade } = data.banner;
 const placed = layout === 'placed';
 
 // バナーの高さの上限（下の .banner の height と合わせる）
@@ -21,7 +21,7 @@ const maxHeight = 240;
 const [x, y] = position.split(' ').map((v) => parseFloat(v) / 100);
 const imageStyle = placed
   ? // 絵を縮めて置く。高さはバナーの zoom 倍、置く場所は position
-    `--zoom: ${zoom}; --x: ${x}; --y: ${y}`
+    `--zoom: ${zoom}; --x: ${x}; --y: ${y}; --fade: ${fade}`
   : // 絵を横幅いっぱいに敷き、position の点を中心に zoom 倍する
     `object-position: ${position}; transform-origin: ${position}; transform: scale(${zoom})`;
 const sizes =
@@ -87,9 +87,9 @@ const sizes =
     left: calc(var(--x) * 100%);
     top: calc(var(--y) * 100%);
     translate: calc(var(--x) * -100%) calc(var(--y) * -100%);
-    /* 絵の中心から外へ向かって、まわりへ溶かす */
+    /* 絵の中心から外へ向かって、まわりへ溶かす。--fade が小さいほど、上下まではっきり見える（左右は端が見えないよう、いつも同じだけ溶かす） */
     mask-image: radial-gradient(
-      ellipse 52% 34% at 50% 42%,
+      ellipse 52% calc(34% / var(--fade)) at 50% 42%,
       #000 30%,
       rgb(0 0 0 / 0.7) 55%,
       rgb(0 0 0 / 0.25) 80%,

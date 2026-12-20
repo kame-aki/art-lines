@@ -13,8 +13,9 @@
   "banner": {
     "work": "leonardo/mona-lisa",
     "layout": "placed",
-    "position": "86% 20%",
-    "zoom": 2,
+    "position": "86% 8%",
+    "zoom": 1.6,
+    "fade": 0.6,
     "place": "bottom-left",
     "tone": "light"
   },
