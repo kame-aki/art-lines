@@ -13,22 +13,36 @@ const work = (await getEntry(data.banner.work))!;
 const image = imageOf(work);
 const open = data.status === 'open';
 const Tag = open ? 'a' : 'div';
-const { layout, position, zoom, place, tone, fill, fade, width } = data.banner;
+const { layout, position, zoom, place, tone, fill, fade, width, wide } = data.banner;
 const placed = layout === 'placed';
 
 // バナーの高さの上限（下の .banner の height と合わせる）
 const maxHeight = 240;
-const [x, y] = position.split(' ').map((v) => parseFloat(v) / 100);
+// PC幅（下の @media と合わせる）。wide はこの幅以上のときだけ使う
+const wideFrom = 768;
+const point = (p: string) => p.split(' ').map((v) => parseFloat(v) / 100);
+const [x, y] = point(position);
 const imageStyle = placed
-  ? // 絵を縮めて置く。高さはバナーの zoom 倍（width があれば、幅をバナーの width にする）、置く場所は position
-    `--x: ${x}; --y: ${y}; --fade: ${fade}; ` + (width ? `width: ${width}; height: auto` : `--zoom: ${zoom}`)
+  ? // 絵を縮めて置く。大きさはバナーの高さの zoom 倍か、バナーの幅の width。置く場所は position
+    [
+      `--x: ${x}; --y: ${y}; --fade: ${fade}`,
+      width ? `--w: ${width}` : `--zoom: ${zoom}`,
+      wide && `--x-wide: ${point(wide.position)[0]}; --y-wide: ${point(wide.position)[1]}; --w-wide: ${wide.width}`,
+    ]
+      .filter(Boolean)
+      .join('; ')
   : // 絵を横幅いっぱいに敷き、position の点を中心に zoom 倍する
     `object-position: ${position}; transform-origin: ${position}; transform: scale(${zoom})`;
+// 画面幅ごとの、絵の表示幅
+const vw = (w: string) => `${parseFloat(w)}vw`;
 const sizes =
   placed && image
-    ? width
-      ? `(max-width: 1100px) ${parseFloat(width)}vw, ${Math.round((1100 * parseFloat(width)) / 100)}px`
-      : `${Math.round(maxHeight * zoom * (image.width / image.height))}px`
+    ? [
+        wide && `(min-width: 1100px) ${Math.round((1100 * parseFloat(wide.width)) / 100)}px, (min-width: ${wideFrom}px) ${vw(wide.width)}`,
+        width ? vw(width) : `${Math.round(maxHeight * zoom * (image.width / image.height))}px`,
+      ]
+        .filter(Boolean)
+        .join(', ')
     : `(max-width: 1100px) ${Math.round(100 * zoom)}vw, ${Math.round(1100 * zoom)}px`;
 ---
 
@@ -45,6 +59,7 @@ const sizes =
           alt=""
           widths={[...[640, 1100, 1600, 2200].filter((w) => w < image.width), image.width]}
           sizes={sizes}
+          class:list={{ sized: width, wide }}
           style={imageStyle}
         />
       </span>
@@ -97,7 +112,19 @@ const sizes =
       rgb(0 0 0 / 0.25) 80%,
       transparent
     );
+  }  /* width：絵の幅をバナーの幅の割合で決める */
+  .banner.placed img.sized { width: var(--w); height: auto; }
+  /* wide：PC幅では、絵の位置と幅を差し替える（上の wideFrom と合わせる） */
+  @media (min-width: 768px) {
+    .banner.placed img.wide {
+      width: var(--w-wide);
+      height: auto;
+      left: calc(var(--x-wide) * 100%);
+      top: calc(var(--y-wide) * 100%);
+      translate: calc(var(--x-wide) * -100%) calc(var(--y-wide) * -100%);
+    }
   }
+
   /* 絵の横に名前が収まらない狭い画面では、名前を折り返す */
   .banner.placed .text { max-width: 50%; }
   .banner.coming img { filter: grayscale(1) brightness(0.6); }

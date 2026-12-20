@@ -51,6 +51,8 @@ const artists = defineCollection({
       zoom: z.number().min(1).default(1),
       // placed のとき、絵の幅をバナーの幅の割合で決める（50% など）。書くと zoom の代わりにこちらを使う
       width: z.string().regex(/^\d+(\.\d+)?%$/).optional(),
+      // placed のとき、PC幅（768px以上）でだけ使う position と width。スマホとPCで構図を変えたいときに使う
+      wide: z.object({ position: z.string(), width: z.string().regex(/^\d+(\.\d+)?%$/) }).optional(),
       // placed のとき、絵の上下をぼかす強さ。1 で標準、小さいほどぼかしが薄く、絵の上下まではっきり見える
       fade: z.number().gt(0).max(1).default(1),
       // placed のとき、絵のまわりを塗る色。省略するとグループの背景がそのまま見える

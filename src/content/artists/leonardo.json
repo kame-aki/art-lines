@@ -15,6 +15,10 @@
     "layout": "placed",
     "position": "92% 16%",
     "width": "50%",
+    "wide": {
+      "position": "100% 18%",
+      "width": "88%"
+    },
     "fade": 0.6,
     "place": "bottom-left",
     "tone": "light"
