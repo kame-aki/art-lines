@@ -1,17 +1,50 @@
 import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { themes } from './lib/theme';
+
+// 画家のグループ（バロック、印象派など）。画家一覧はこの order の順に並ぶ
+const movements = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/movements' }),
+  schema: z.object({
+    name: z.string(),
+    nameEn: z.string(),
+    period: z.string(),
+    order: z.number(),
+    // 画家一覧でのグループの背景色。src/styles/themes.css のテーマ名
+    theme: z.enum(themes),
+  }),
+});
 
 const artists = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/content/artists' }),
   schema: z.object({
     name: z.string(),
+    // 画家の出身の言語での名前。画家一覧のバナーに出す
+    nameNative: z.string(),
+    // nameNative の言語（nl、fr など）
+    lang: z.string(),
     nameEn: z.string(),
     born: z.number(),
     died: z.number(),
     place: z.string(),
+    movement: reference('movements'),
     status: z.enum(['open', 'coming']),
     summary: z.string(),
+    // 画家の名前に使うフォント。src/styles/fonts.css で読み込んだもの
+    font: z.string(),
+    // 画家一覧のバナー
+    banner: z.object({
+      work: reference('works'),
+      // 絵のどこを見せるか（CSS の object-position）。縦が 0% で上端、100% で下端
+      position: z.string(),
+      // 拡大する倍率。position の点を中心に拡大する。名前を絵の空いたところに置きたいときに使う
+      zoom: z.number().min(1).default(1),
+      // 名前を置く場所
+      place: z.enum(['top-left', 'top-right', 'bottom-left', 'bottom-right']),
+      // 名前の色。light は暗い絵の上、dark は明るい絵の上
+      tone: z.enum(['light', 'dark']),
+    }),
     chapters: z.array(z.object({ id: z.string(), title: z.string() })),
   }),
 });
@@ -46,4 +79,4 @@ const works = defineCollection({
   }),
 });
 
-export const collections = { artists, works };
+export const collections = { movements, artists, works };

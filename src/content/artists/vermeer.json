@@ -1,11 +1,22 @@
 {
   "name": "ヨハネス・フェルメール",
+  "nameNative": "Johannes Vermeer",
+  "lang": "nl",
   "nameEn": "Johannes Vermeer",
   "born": 1632,
   "died": 1675,
   "place": "オランダ、デルフト",
+  "movement": "baroque",
   "status": "open",
   "summary": "1632年にデルフトで洗礼を受け、1675年に43歳で亡くなった画家。室内にたたずむ人物と、窓から差す光を描いた。",
+  "font": "IM Fell DW Pica",
+  "banner": {
+    "work": "vermeer/girl-with-a-pearl-earring",
+    "position": "0% 40%",
+    "zoom": 1.35,
+    "place": "bottom-left",
+    "tone": "light"
+  },
   "chapters": [
     {
       "id": "early",

@@ -1,11 +1,21 @@
 {
   "name": "ウジェーヌ・ブーダン",
+  "nameNative": "Eugène Boudin",
+  "lang": "fr",
   "nameEn": "Eugène Boudin",
   "born": 1824,
   "died": 1898,
   "place": "フランス、ノルマンディー",
+  "movement": "impressionism",
   "status": "open",
   "summary": "1824年にオンフルールで生まれ、1898年にドーヴィルで亡くなった画家。ノルマンディーの浜辺と港、その上に広がる空を、戸外で描き続けた。若いモネに外で描くことを教え、コローからは「空の王」と呼ばれた。",
+  "font": "GFS Didot",
+  "banner": {
+    "work": "boudin/marine-mulhouse",
+    "position": "50% 62%",
+    "place": "top-left",
+    "tone": "dark"
+  },
   "chapters": [
     {
       "id": "early",

@@ -1,6 +1,6 @@
 # art-lines
 
-画家の作品と歴史を、展覧会のように流し見するサイト。いまの画家はフェルメール（36点）とウジェーヌ・ブーダン（54点）。
+画家の作品と歴史を、展覧会のように流し見するサイト。いまの画家はフェルメール（36点）とウジェーヌ・ブーダン（56点）。
 
 公開先：https://kame-aki.github.io/art-lines/
 
@@ -24,17 +24,20 @@ npm run dev      # http://localhost:4321/art-lines/
 | 場所 | 内容 |
 |---|---|
 | `src/pages/index.astro` | エントランス |
-| `src/pages/artists.astro` | 画家一覧 |
+| `src/pages/artists.astro` | 画家一覧。グループ（バロック、印象派など）ごとに、画家のバナーを並べる |
+| `src/components/ArtistBanner.astro` | 画家一覧のバナー。絵を横長に切り抜き、出身の言語の名前を重ねる |
 | `src/pages/vermeer/` | フェルメールの展示室。演出は画家ごとに自由に作る |
 | `src/pages/boudin/` | ブーダンの展示室（濃紺のテーマ） |
 | `src/pages/works/` | 作品ページ（全画家共通）。直接開いたり共有したりするとき用 |
 | `src/components/WorkDialog.astro` | 作品のダイアログ（全画家共通）。展示室で作品をクリックすると開く |
 | `src/components/WorkDetail.astro` | 作品の画像とキャプション。作品ページとダイアログで共通 |
 | `src/pages/credits.astro` | 画像クレジット |
-| `src/content/artists/` | 画家のデータ。章の名前と順番もここ |
+| `src/content/movements/` | 画家のグループ。名前、時代、並び順、背景色 |
+| `src/content/artists/` | 画家のデータ。章の名前と順番、グループ、バナーの設定もここ |
 | `src/content/works/<画家>/` | 作品のデータ。1作品1ファイル |
 | `src/assets/works/<画家>/` | 作品の画像（`npm run images` が保存する） |
 | `src/styles/themes.css` | 色のテーマ。ページの色はここの変数だけを使う |
+| `src/styles/fonts.css` | 画家の名前に使うフォント |
 | `src/lib/theme.ts` | サイト共通のテーマ（`siteTheme`）とテーマの一覧 |
 
 ## 色のテーマ
@@ -45,10 +48,27 @@ npm run dev      # http://localhost:4321/art-lines/
 
 ## 画家を増やす
 
-1. `src/content/artists/<画家>.json` を作る
+1. `src/content/artists/<画家>.json` を作る。グループ（`movement`）がまだなければ `src/content/movements/` に足す
 2. `src/content/works/<画家>/` に作品のデータを作る
 3. `npm run images` で画像を取得する
-4. `src/pages/<画家>/index.astro` に展示室を作る。色を変えたければ `<Base theme="...">` を指定する。作品へのリンクに `data-work={work.id}` を付け、`<WorkDialog works={works} />` を1つ置くとダイアログで開く
+4. 画家一覧のバナーを決める（下の「画家一覧のバナー」）
+5. `src/pages/<画家>/index.astro` に展示室を作る。色を変えたければ `<Base theme="...">` を指定する。作品へのリンクに `data-work={work.id}` を付け、`<WorkDialog works={works} />` を1つ置くとダイアログで開く
+
+## 画家一覧のバナー
+
+画家のデータに次を書く。
+
+| 項目 | 内容 |
+|---|---|
+| `nameNative`、`lang` | 出身の言語での名前と、その言語（`nl`、`fr` など）。バナーに大きく出す |
+| `font` | 名前のフォント。`src/styles/fonts.css` で読み込んだ名前を書く。足すときは `npm install @fontsource/<名前>` して、そこに `@import` を足す |
+| `banner.work` | 使う作品（`vermeer/girl-with-a-pearl-earring` など）。切り抜くので、改変禁止の作品は使わない |
+| `banner.position` | 絵のどこを見せるか。`横 縦` の割合で、縦は `0%` で上端、`100%` で下端 |
+| `banner.zoom` | 拡大する倍率（省略すると1）。`position` の点を中心に拡大する。顔などに名前がかぶるとき、絵を寄せて空いたところを作る |
+| `banner.place` | 名前を置く場所。`top-left`、`top-right`、`bottom-left`、`bottom-right` |
+| `banner.tone` | 名前の色。暗い絵の上は `light`、明るい絵の上は `dark` |
+
+PCとスマホでは見える範囲が違うので、両方の幅で確かめる。
 
 ## 画像の利用条件
 

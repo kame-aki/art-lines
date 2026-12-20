@@ -1,0 +1,10 @@
+/*
+ * 画家の名前に使うフォント。画家のデータの font にはここで読み込んだ名前を書く。
+ * フォントを足すときは npm install @fontsource/<名前> して、ここに @import を足す。
+ */
+
+/* フェルメール：17世紀にオランダ人のペーテル・デ・ヴァルペルヘンがオックスフォードで彫った活字（Fell types）の復刻 */
+@import '@fontsource/im-fell-dw-pica/latin-400.css';
+
+/* ブーダン：19世紀フランスのディド体を思わせる書体 */
+@import '@fontsource/gfs-didot/latin-400.css';

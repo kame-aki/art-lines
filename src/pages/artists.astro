@@ -1,24 +1,58 @@
 ---
 import { getCollection } from 'astro:content';
+import ArtistBanner from '../components/ArtistBanner.astro';
 import Base from '../layouts/Base.astro';
-import { href, worksOf } from '../lib/works';
+import { worksOf } from '../lib/works';
+import '../styles/fonts.css';
 
+const movements = (await getCollection('movements')).sort((a, b) => a.data.order - b.data.order);
 const artists = await Promise.all(
-  (await getCollection('artists')).map(async (artist) => ({ ...artist, count: (await worksOf(artist.id)).length })),
+  (await getCollection('artists')).map(async (artist) => ({ artist, count: (await worksOf(artist.id)).length })),
 );
+const groups = movements
+  .map((movement) => ({
+    movement,
+    artists: artists
+      .filter(({ artist }) => artist.data.movement.id === movement.id)
+      .sort((a, b) => a.artist.data.born - b.artist.data.born),
+  }))
+  .filter((group) => group.artists.length > 0);
 ---
 
 <Base title="画家一覧">
   <h1>画家一覧</h1>
-  <ul>
-    {
-      artists.map(({ id, data, count }) => (
-        <li>
-          {data.status === 'open' ? <a href={href(`${id}/`)}>{data.name}</a> : <span>{data.name}（準備中）</span>}
-          <br />
-          {data.born}–{data.died}、{count}点
-        </li>
-      ))
-    }
-  </ul>
+  {
+    groups.map(({ movement, artists }) => (
+      <section class="movement" data-theme={movement.data.theme} aria-labelledby={`movement-${movement.id}`}>
+        <header>
+          <h2 id={`movement-${movement.id}`}>{movement.data.name}</h2>
+          <p>
+            <span lang="en">{movement.data.nameEn}</span>　{movement.data.period}
+          </p>
+        </header>
+        <ul>
+          {artists.map(({ artist, count }) => (
+            <li>
+              <ArtistBanner artist={artist} count={count} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
 </Base>
+
+<style>
+  /* グループの背景色は画面の横幅いっぱいに塗る。横スクロールが出ないよう影で塗り、左右を切り抜く */
+  .movement {
+    background: var(--bg);
+    color: var(--fg);
+    box-shadow: 0 0 0 100vmax var(--bg);
+    clip-path: inset(0 -100vmax);
+    padding-block: 40px 56px;
+  }
+  header { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+  h2 { margin: 0; font-size: 22px; font-weight: normal; letter-spacing: 0.1em; }
+  header p { margin: 0; color: var(--fg-muted); font-size: 13px; letter-spacing: 0.08em; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+</style>
