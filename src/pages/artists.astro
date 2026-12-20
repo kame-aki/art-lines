@@ -30,7 +30,7 @@ function roman(n: number) {
 ---
 
 <Base title="画家一覧">
-  <h1>画家一覧</h1>
+  <h1 class="visually-hidden">画家一覧</h1>
   {
     groups.map(({ movement, artists }, i) => (
       <section
@@ -61,6 +61,16 @@ function roman(n: number) {
 </Base>
 
 <style>
+  /* 画面には出さず、読み上げには残す（ページの見出しとして） */
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
   /* グループの背景色は画面の横幅いっぱいに塗る。横スクロールが出ないよう影で塗り、左右を切り抜く */
   .movement {
     background: var(--bg);
@@ -84,7 +94,7 @@ function roman(n: number) {
     border-right: 1px solid var(--line);
     font-family: 'Cormorant Garamond', serif;
     font-weight: 300;
-    font-size: clamp(56px, 9vw, 96px);
+    font-size: clamp(44px, 6.8vw, 72px);
     line-height: 0.85;
     color: var(--fg-muted);
   }
@@ -93,7 +103,7 @@ function roman(n: number) {
     width: fit-content;
     font-family: 'Shippori Mincho', serif;
     font-weight: 500;
-    font-size: clamp(34px, 5.6vw, 60px);
+    font-size: clamp(26px, 4.2vw, 44px);
     line-height: 1.2;
     letter-spacing: 0.3em;
   }
