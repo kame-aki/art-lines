@@ -13,36 +13,39 @@ const work = (await getEntry(data.banner.work))!;
 const image = imageOf(work);
 const open = data.status === 'open';
 const Tag = open ? 'a' : 'div';
-const { position, zoom, place, tone, fill } = data.banner;
+const { layout, position, zoom, place, tone, fill } = data.banner;
+const placed = layout === 'placed';
 
 // バナーの高さの上限（下の .banner の height と合わせる）
 const maxHeight = 240;
 const [x, y] = position.split(' ').map((v) => parseFloat(v) / 100);
-const imageStyle = fill
+const imageStyle = placed
   ? // 絵を縮めて置く。高さはバナーの zoom 倍、置く場所は position
     `--zoom: ${zoom}; --x: ${x}; --y: ${y}`
   : // 絵を横幅いっぱいに敷き、position の点を中心に zoom 倍する
     `object-position: ${position}; transform-origin: ${position}; transform: scale(${zoom})`;
 const sizes =
-  fill && image
+  placed && image
     ? `${Math.round(maxHeight * zoom * (image.width / image.height))}px`
     : `(max-width: 1100px) ${Math.round(100 * zoom)}vw, ${Math.round(1100 * zoom)}px`;
 ---
 
 <Tag
-  class:list={['banner', ...place.split('-'), tone, { coming: !open, fill }]}
+  class:list={['banner', ...place.split('-'), tone, { coming: !open, placed }]}
   href={open ? href(`${artist.id}/`) : undefined}
-  style={fill ? `background: ${fill}` : undefined}
+  style={placed && fill ? `background: ${fill}` : undefined}
 >
   {
     image && (
-      <Image
-        src={image}
-        alt=""
-        widths={[...[640, 1100, 1600, 2200].filter((w) => w < image.width), image.width]}
-        sizes={sizes}
-        style={imageStyle}
-      />
+      <span class="art">
+        <Image
+          src={image}
+          alt=""
+          widths={[...[640, 1100, 1600, 2200].filter((w) => w < image.width), image.width]}
+          sizes={sizes}
+          style={imageStyle}
+        />
+      </span>
     )
   }
   <span class="text">
@@ -64,6 +67,7 @@ const sizes =
   }
   .banner.top { align-items: flex-start; }
   .banner.right { justify-content: flex-end; text-align: right; }
+  .art { position: absolute; inset: 0; }
   .banner img {
     position: absolute;
     inset: 0;
@@ -72,28 +76,28 @@ const sizes =
     object-fit: cover;
     transition: filter 0.4s;
   }
-  /* fill：絵を縮めて置き、左右の端を背景の色へ溶かす */
-  .banner.fill img {
+  /* placed：絵を縮めて置き、端をまわり（fill の色か、グループの背景）へ溶かす */
+  .banner.placed { background: transparent; }
+  /* バナーの上下で絵が切れて見えないよう、上下の端も溶かす */
+  .banner.placed .art { mask-image: linear-gradient(transparent, #000 12%, #000 65%, transparent); }
+  .banner.placed img {
     inset: auto;
     width: auto;
     height: calc(var(--zoom) * 100%);
     left: calc(var(--x) * 100%);
     top: calc(var(--y) * 100%);
     translate: calc(var(--x) * -100%) calc(var(--y) * -100%);
-    mask-image: linear-gradient(
-      to right,
-      transparent,
-      rgb(0 0 0 / 0.08) 12%,
-      rgb(0 0 0 / 0.25) 24%,
-      rgb(0 0 0 / 0.5) 36%,
-      rgb(0 0 0 / 0.8) 46%,
-      #000 55%,
-      #000 92%,
+    /* 絵の中心から外へ向かって、まわりへ溶かす */
+    mask-image: radial-gradient(
+      ellipse 52% 34% at 50% 42%,
+      #000 30%,
+      rgb(0 0 0 / 0.7) 55%,
+      rgb(0 0 0 / 0.25) 80%,
       transparent
     );
   }
   /* 絵の横に名前が収まらない狭い画面では、名前を折り返す */
-  .banner.fill .text { max-width: 50%; }
+  .banner.placed .text { max-width: 50%; }
   .banner.coming img { filter: grayscale(1) brightness(0.6); }
   .text { position: relative; display: grid; gap: 2px; padding: clamp(16px, 3vw, 32px); }
   .name { font-size: clamp(28px, 5.4vw, 56px); line-height: 1.1; }

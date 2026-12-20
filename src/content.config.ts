@@ -9,10 +9,15 @@ const movements = defineCollection({
   schema: z.object({
     name: z.string(),
     nameEn: z.string(),
+    // 時代（1600–1750 など）
     period: z.string(),
+    // 見出しの下に添える一行の解説
+    lead: z.string(),
     order: z.number(),
     // 画家一覧でのグループの背景色。src/styles/themes.css のテーマ名
     theme: z.enum(themes),
+    // グループの背景の演出。spotlight：左上から光が差し、見出しの文字が右へ行くほど闇に沈む
+    effect: z.enum(['spotlight']).optional(),
   }),
 });
 
@@ -36,13 +41,15 @@ const artists = defineCollection({
     // 画家一覧のバナー
     banner: z.object({
       work: reference('works'),
+      // cover：絵を横幅いっぱいに敷く。placed：絵を縮めて置き、端をまわりへ溶かす
+      layout: z.enum(['cover', 'placed']).default('cover'),
       // 絵のどこを見せるか（CSS の object-position）。縦が 0% で上端、100% で下端
-      // fill があるときは、絵をバナーのどこに置くか。横が 0% で左端、100% で右端
+      // placed のときは、絵をバナーのどこに置くか。横が 0% で左端、100% で右端
       position: z.string(),
       // 拡大する倍率。position の点を中心に拡大する。名前を絵の空いたところに置きたいときに使う
-      // fill があるときは、絵の高さがバナーの高さの何倍か
+      // placed のときは、絵の高さがバナーの高さの何倍か
       zoom: z.number().min(1).default(1),
-      // 絵を横幅いっぱいに敷かず、縮めて置き、残りをこの色で塗る。絵の背景の色にすると自然につながる
+      // placed のとき、絵のまわりを塗る色。省略するとグループの背景がそのまま見える
       fill: z.string().optional(),
       // 名前を置く場所
       place: z.enum(['top-left', 'top-right', 'bottom-left', 'bottom-right']),

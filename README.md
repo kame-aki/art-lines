@@ -32,19 +32,19 @@ npm run dev      # http://localhost:4321/art-lines/
 | `src/components/WorkDialog.astro` | 作品のダイアログ（全画家共通）。展示室で作品をクリックすると開く |
 | `src/components/WorkDetail.astro` | 作品の画像とキャプション。作品ページとダイアログで共通 |
 | `src/pages/credits.astro` | 画像クレジット |
-| `src/content/movements/` | 画家のグループ。名前、時代、並び順、背景色 |
+| `src/content/movements/` | 画家のグループ。名前、時代、一行の解説、並び順、背景色、背景の演出 |
 | `src/content/artists/` | 画家のデータ。章の名前と順番、グループ、バナーの設定もここ |
 | `src/content/works/<画家>/` | 作品のデータ。1作品1ファイル |
 | `src/assets/works/<画家>/` | 作品の画像（`npm run images` が保存する） |
 | `src/styles/themes.css` | 色のテーマ。ページの色はここの変数だけを使う |
-| `src/styles/fonts.css` | 画家の名前に使うフォント |
+| `src/styles/fonts.css` | 画家の名前とグループの見出しに使うフォント |
 | `src/lib/theme.ts` | サイト共通のテーマ（`siteTheme`）とテーマの一覧 |
 
 ## 色のテーマ
 
 - サイト全体の色を変える：`src/lib/theme.ts` の `siteTheme` を書き換える（いまは `sumi`）
 - 画家の展示室だけ変える：`<Base theme="navy">` のように指定する
-- 使える名前：`sumi`（墨）、`charcoal`（チャコール）、`cool`（冷たい黒）、`green`（深緑）、`navy`（濃紺）、`bordeaux`（ボルドー）
+- 使える名前：`sumi`（墨）、`charcoal`（チャコール）、`cool`（冷たい黒）、`green`（深緑）、`navy`（濃紺）、`bordeaux`（ボルドー）、`kuro`（黒）
 
 ## 画家を増やす
 
@@ -63,13 +63,26 @@ npm run dev      # http://localhost:4321/art-lines/
 | `nameNative`、`lang` | 出身の言語での名前と、その言語（`nl`、`fr` など）。バナーに大きく出す |
 | `font` | 名前のフォント。`src/styles/fonts.css` で読み込んだ名前を書く。足すときは `npm install @fontsource/<名前>` して、そこに `@import` を足す |
 | `banner.work` | 使う作品（`vermeer/girl-with-a-pearl-earring` など）。切り抜くので、改変禁止の作品は使わない |
-| `banner.position` | 絵のどこを見せるか。`横 縦` の割合で、縦は `0%` で上端、`100%` で下端。`fill` があるときは、絵をバナーのどこに置くか（`100% 38%` なら右端） |
-| `banner.zoom` | 拡大する倍率（省略すると1）。`position` の点を中心に拡大する。顔などに名前がかぶるとき、絵を寄せて空いたところを作る。`fill` があるときは、絵の高さがバナーの高さの何倍か |
-| `banner.fill` | 省略できる。書くと、絵を横幅いっぱいに敷かず縮めて置き、残りをこの色で塗る。絵の端はこの色へ溶ける。絵の背景の色（フェルメールなら `#262013`）にすると自然につながる |
+| `banner.layout` | `cover`（省略したとき）：絵を横幅いっぱいに敷く。`placed`：絵を縮めて置き、端をグループの背景へ溶かす。背景が暗い絵を暗いグループに置くと、闇から浮かび上がるように見える |
+| `banner.position` | 絵のどこを見せるか。`横 縦` の割合で、縦は `0%` で上端、`100%` で下端。`placed` のときは、絵をバナーのどこに置くか（`100% 38%` なら右端） |
+| `banner.zoom` | 拡大する倍率（省略すると1）。`position` の点を中心に拡大する。顔などに名前がかぶるとき、絵を寄せて空いたところを作る。`placed` のときは、絵の高さがバナーの高さの何倍か |
+| `banner.fill` | `placed` のときだけ。省略できる。書くと、絵のまわりをこの色で塗る |
 | `banner.place` | 名前を置く場所。`top-left`、`top-right`、`bottom-left`、`bottom-right` |
 | `banner.tone` | 名前の色。暗い絵の上は `light`、明るい絵の上は `dark` |
 
 PCとスマホでは見える範囲が違うので、両方の幅で確かめる。
+
+## 画家一覧のグループ
+
+`src/content/movements/<グループ>.json` に書く。画家一覧には `order` の順に、展覧会の章のように I、II、III…と番号が振られて並ぶ。画家がいないグループは出ない。
+
+| 項目 | 内容 |
+|---|---|
+| `name`、`nameEn` | 見出しの名前（バロック）と英語名（Baroque） |
+| `period` | 時代（1600–1750） |
+| `lead` | 見出しの下に添える一行の解説 |
+| `theme` | 背景の色。色のテーマの名前 |
+| `effect` | 省略できる。背景の演出。`spotlight`：上から光が差し、見出しの文字が右へ行くほど闇に沈む |
 
 ## 画像の利用条件
 

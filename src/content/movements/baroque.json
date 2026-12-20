@@ -1,7 +1,9 @@
 {
   "name": "バロック",
   "nameEn": "Baroque",
-  "period": "17世紀",
+  "period": "1600–1750",
+  "lead": "闇の中から、光が人物を浮かび上がらせる",
   "order": 10,
-  "theme": "bordeaux"
+  "theme": "kuro",
+  "effect": "spotlight"
 }

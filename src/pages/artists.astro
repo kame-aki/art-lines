@@ -14,18 +14,39 @@ const groups = movements
       .sort((a, b) => a.data.born - b.data.born),
   }))
   .filter((group) => group.artists.length > 0);
+
+/** 章の番号。展覧会の章のようにローマ数字で振る */
+function roman(n: number) {
+  const digits: [number, string][] = [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
+  let out = '';
+  for (const [value, letter] of digits) {
+    while (n >= value) {
+      out += letter;
+      n -= value;
+    }
+  }
+  return out;
+}
 ---
 
 <Base title="画家一覧">
   <h1>画家一覧</h1>
   {
-    groups.map(({ movement, artists }) => (
-      <section class="movement" data-theme={movement.data.theme} aria-labelledby={`movement-${movement.id}`}>
+    groups.map(({ movement, artists }, i) => (
+      <section
+        class:list={['movement', movement.data.effect]}
+        data-theme={movement.data.theme}
+        aria-labelledby={`movement-${movement.id}`}
+      >
         <header>
-          <h2 id={`movement-${movement.id}`}>{movement.data.name}</h2>
-          <p>
-            <span lang="en">{movement.data.nameEn}</span>　{movement.data.period}
-          </p>
+          <span class="number" lang="en" aria-hidden="true">{roman(i + 1)}</span>
+          <div>
+            <h2 id={`movement-${movement.id}`}>{movement.data.name}</h2>
+            <p class="sub">
+              <span lang="en">{movement.data.nameEn}</span> <span>{movement.data.period}</span>
+            </p>
+            <p class="lead">{movement.data.lead}</p>
+          </div>
         </header>
         <ul>
           {artists.map((artist) => (
@@ -46,10 +67,74 @@ const groups = movements
     color: var(--fg);
     box-shadow: 0 0 0 100vmax var(--bg);
     clip-path: inset(0 -100vmax);
-    padding-block: 40px 56px;
+    padding-block: clamp(48px, 8vw, 80px);
   }
-  header { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
-  h2 { margin: 0; font-size: 22px; font-weight: normal; letter-spacing: 0.1em; }
-  header p { margin: 0; color: var(--fg-muted); font-size: 13px; letter-spacing: 0.08em; }
+
+  /* 見出し：展覧会の章の入口。番号、縦線、名前 */
+  header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: clamp(16px, 3vw, 32px);
+    align-items: start;
+    margin-bottom: clamp(28px, 4vw, 44px);
+  }
+  .number {
+    min-width: 1.4em;
+    padding-right: clamp(16px, 3vw, 32px);
+    border-right: 1px solid var(--line);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(56px, 9vw, 96px);
+    line-height: 0.85;
+    color: var(--fg-muted);
+  }
+  h2 {
+    margin: 0;
+    width: fit-content;
+    font-family: 'Shippori Mincho', serif;
+    font-weight: 500;
+    font-size: clamp(34px, 5.6vw, 60px);
+    line-height: 1.2;
+    letter-spacing: 0.3em;
+  }
+  .sub {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1em;
+    margin: 4px 0 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    letter-spacing: 0.2em;
+    color: var(--fg-muted);
+  }
+  .sub span { white-space: nowrap; }
+  .lead {
+    margin: 14px 0 0;
+    word-break: auto-phrase; /* 日本語を文節で折り返す */
+    text-wrap: balance;
+    font-family: 'Shippori Mincho', serif;
+    font-size: 15px;
+    letter-spacing: 0.1em;
+  }
   ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+
+  /* spotlight：見出しの上から光が差し、見出しの文字は右へ行くほど闇に沈む */
+  /* 光は本文の幅の中に収め、左右の端では消えるようにする（端で光が切れて見えないように） */
+  .spotlight {
+    background:
+      radial-gradient(ellipse 27% 90% at 27% 0%, color-mix(in srgb, var(--fg) 13%, var(--bg)), transparent),
+      var(--bg);
+  }
+  .spotlight h2 {
+    background: linear-gradient(
+      100deg,
+      var(--fg) 0%,
+      var(--fg) 30%,
+      color-mix(in srgb, var(--fg) 45%, var(--bg)) 75%,
+      color-mix(in srgb, var(--fg) 25%, var(--bg)) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
 </style>

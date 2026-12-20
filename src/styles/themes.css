@@ -61,3 +61,12 @@
   --line: #4a3134;
   --surface: #372123;
 }
+
+/* G 黒：光の明暗を見せる、ほぼ純粋な黒 */
+[data-theme='kuro'] {
+  --bg: #0b0a09;
+  --fg: #ebe3d3;
+  --fg-muted: #8f877b;
+  --line: #2e2a25;
+  --surface: #191714;
+}

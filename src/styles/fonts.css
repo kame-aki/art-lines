@@ -8,3 +8,10 @@
 
 /* ブーダン：19世紀フランスのディド体を思わせる書体 */
 @import '@fontsource/gfs-didot/latin-400.css';
+
+/* 画家一覧のグループの見出し。和文はしっぽり明朝、欧文と数字は Cormorant Garamond */
+/* 和文は文字の範囲ごとに分かれていて、ページで使う文字の分だけ読み込まれる */
+@import '@fontsource/shippori-mincho/400.css';
+@import '@fontsource/shippori-mincho/500.css';
+@import '@fontsource/cormorant-garamond/latin-300.css';
+@import '@fontsource/cormorant-garamond/latin-400.css';
